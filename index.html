@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.T.A.R. Cards and more… | Sports Cards &amp; Pokémon, Southeastern PA</title>
+<meta name="description" content="S.T.A.R. Cards and more… — football, baseball, basketball and Pokémon cards. Find our tables at card shows across Montgomery, Chester and Berks counties, PA.">
+<style>
+  :root{
+    --navy:#0d1b3d; --navy-2:#16295a; --red:#c8102e; --red-dark:#9e0c24;
+    --white:#ffffff; --off:#f4f6fb; --ink:#1a1f2e; --muted:#5b6478; --line:#dde2ee;
+    --radius:14px; --max:1100px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55}
+  a{color:var(--red)}
+  img{max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+  /* Announcement bar */
+  .announce{background:var(--red);color:#fff;text-align:center;font-weight:600;font-size:.95rem;padding:9px 16px}
+  .announce a{color:#fff}
+
+  /* Header */
+  header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:var(--max);margin:0 auto;flex-wrap:wrap}
+  .logo{color:#fff;text-decoration:none;line-height:1}
+  .logo b{font-size:1.6rem;letter-spacing:.06em;font-weight:900}
+  .logo b span{color:var(--red)}
+  .logo small{display:block;font-style:italic;font-size:.85rem;opacity:.85;margin-top:3px;letter-spacing:.04em}
+  nav{display:flex;gap:18px;flex-wrap:wrap}
+  nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;opacity:.9}
+  nav a:hover{opacity:1;text-decoration:underline}
+
+  /* Hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 60%,#233a78 100%);color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,#fff 40px 80px)}
+  .hero-logo{display:block;width:100%;max-width:820px;height:auto;margin:0 0 24px}
+  @media (max-width:600px){.hero-logo{max-width:360px;margin:0 auto 24px}}
+  .logo img{height:46px;width:auto;display:block}
+  .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:0 0 14px}
+  .hero p{font-size:1.15rem;max-width:640px;opacity:.92;margin:0 0 26px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+  .btn.primary{background:var(--red);color:#fff}
+  .btn.primary:hover{background:var(--red-dark)}
+  .btn.ghost{border:2px solid #fff;color:#fff}
+  .btn.ghost:hover{background:#fff;color:var(--navy)}
+
+  section{padding:64px 0}
+  section.alt{background:var(--off)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 8px;color:var(--navy)}
+  .lead{color:var(--muted);margin:0 0 30px;max-width:700px}
+
+  /* Card-line tiles */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;border-top:6px solid var(--navy)}
+  .tile:nth-child(2n){border-top-color:var(--red)}
+  .tile .ico{font-size:2rem}
+  .tile h3{margin:8px 0 6px;color:var(--navy)}
+  .tile p{margin:0;color:var(--muted);font-size:.95rem}
+
+  /* Shows */
+  .shows{display:grid;gap:12px}
+  .show{display:grid;grid-template-columns:110px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px}
+  .date{background:var(--navy);color:#fff;border-radius:10px;text-align:center;padding:8px 6px;line-height:1.1}
+  .date .m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;opacity:.85}
+  .date .d{font-size:1.5rem;font-weight:800}
+  .date .w{font-size:.75rem;opacity:.8}
+  .show h3{margin:0 0 2px;font-size:1.1rem;color:var(--navy)}
+  .show p{margin:0;color:var(--muted);font-size:.95rem}
+  .tag{font-size:.8rem;font-weight:700;color:var(--red);white-space:nowrap}
+  .show.next{border:2px solid var(--red)}
+  .findtip{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px}
+  .findtip strong{color:#fff}
+
+  /* Price key */
+  .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .price{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+  .price .amt{font-size:1.6rem;font-weight:800;color:var(--navy)}
+  .dots{display:flex;justify-content:center;gap:6px;margin:10px 0 6px}
+  .dot{width:22px;height:22px;border-radius:50%;border:2px solid rgba(0,0,0,.15)}
+  .price small{color:var(--muted)}
+
+  /* About */
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:start}
+  .founders{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .founder{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .founder .init{width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;display:grid;place-items:center;font-size:1.2rem}
+  .founder:nth-child(2n) .init{background:var(--navy)}
+  .founder h3{margin:10px 0 2px;color:var(--navy)}
+  .founder p{margin:0;color:var(--muted);font-size:.9rem}
+
+  /* Shop + social */
+  .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .link{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:transform .15s,box-shadow .15s}
+  .link:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(13,27,61,.12)}
+  .link h3{margin:0 0 4px;color:var(--navy)}
+  .link p{margin:0;color:var(--muted);font-size:.95rem}
+  .link.soon{opacity:.6;pointer-events:none}
+  .soon-tag{display:inline-block;font-size:.75rem;font-weight:700;background:var(--off);color:var(--muted);padding:2px 8px;border-radius:999px;margin-left:6px}
+
+  .faq{display:grid;gap:10px;max-width:800px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px}
+  .faq summary{font-weight:700;color:var(--navy);cursor:pointer}
+  .faq p{margin:10px 0 0;color:var(--muted)}
+  footer{background:var(--navy);color:#cfd6e8;padding:36px 0;font-size:.9rem}
+  footer a{color:#fff}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:760px){
+    .about{grid-template-columns:1fr}
+    .show{grid-template-columns:84px 1fr}
+    .show .tag{grid-column:2}
+    nav{gap:12px}
+  }
+</style>
+</head>
+<body>
+
+<div class="announce" id="announce">Find us at our next show — <a href="#shows">see the schedule</a></div>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="S.T.A.R. Cards and more, home">
+      <img src="images/star-logo-wide.webp" alt="S.T.A.R. Cards and more…">
+    </a>
+    <nav>
+      <a href="#cards">Our Cards</a>
+      <a href="#shows">Shows</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">Our Story</a>
+      <a href="#shop">Shop Online</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <picture>
+      <source media="(max-width:600px)" srcset="images/star-logo-stacked.webp">
+      <img class="hero-logo" src="images/star-logo-wide.webp" alt="S.T.A.R. Cards and more…">
+    </picture>
+    <h1>Sports cards &amp; Pokémon, from bargain bins to showcase hits.</h1>
+    <p>Three lifetime best friends plus a son, back in the hobby we loved as kids. Come dig through our boxes at card shows across Southeastern PA, or shop with us online.</p>
+    <div class="btns">
+      <a class="btn primary" href="#shows">Where to find us</a>
+      <a class="btn ghost" href="#shop">Shop online</a>
+    </div>
+  </div>
+</section>
+
+<section id="cards">
+  <div class="wrap">
+    <h2>What we carry</h2>
+    <p class="lead">Each partner runs their own line, so you're always talking to someone who knows the cards.</p>
+    <div class="tiles">
+      <div class="tile"><div class="ico">🏈</div><h3>Football</h3><p>Rookies, stars and Hall of Famers, with plenty of hometown favorites.</p></div>
+      <div class="tile"><div class="ico">⚾</div><h3>Baseball</h3><p>Sorted by team so you can find your guys fast, plus stars, rookies and legends.</p></div>
+      <div class="tile"><div class="ico">🏀</div><h3>Basketball</h3><p>Our fastest-growing line, from Prizm to this season's rookies.</p></div>
+      <div class="tile"><div class="ico">⚡</div><h3>Pokémon</h3><p>Singles and hits for collectors and players alike.</p></div>
+    </div>
+    <p class="lead" style="margin-top:24px">Also on the table: Star Wars Topps Chrome, Disney Topps Chrome, Star Wars: Unlimited singles, and supplies like penny sleeves and toploaders.</p>
+  </div>
+</section>
+
+<section id="shows" class="alt">
+  <div class="wrap">
+    <h2>Where to find us</h2>
+    <p class="lead">We set up at card shows across Montgomery, Chester and Berks counties. Past dates drop off automatically.</p>
+    <div class="shows" id="showList">
+      <!-- Each show: data-date is the show day (YYYY-MM-DD). Add or remove rows here. -->
+      <div class="show" data-date="2026-12-13"><div class="date"><div class="m">Dec</div><div class="d">11–13</div><div class="w">Fri–Sun</div></div><div><h3>The Philly Show</h3><p>Greater Philadelphia Expo Center, Oaks, PA</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-01-09"><div class="date"><div class="m">Jan</div><div class="d">9</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-03-13"><div class="date"><div class="m">Mar</div><div class="d">13</div><div class="w">Sat</div></div><div><h3>Ches-Mont Pokémon &amp; TCG Show</h3><p>Norco Fire Co., Pottstown · Free admission</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-04-11"><div class="date"><div class="m">Apr</div><div class="d">11</div><div class="w">Sun</div></div><div><h3>Pennsylvania State Card Show</h3><p>Redner's Event Center at the Reading Fightin Phils ballpark, Reading</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-05-08"><div class="date"><div class="m">May</div><div class="d">8</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-06-05"><div class="date"><div class="m">Jun</div><div class="d">5</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-07-17"><div class="date"><div class="m">Jul</div><div class="d">17</div><div class="w">Sat</div></div><div><h3>Pennsylvania State Card Show</h3><p>Redner's Event Center at the Reading Fightin Phils ballpark, Reading</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-09-18"><div class="date"><div class="m">Sep</div><div class="d">18</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-11-28"><div class="date"><div class="m">Nov</div><div class="d">28</div><div class="w">Sun</div></div><div><h3>Pennsylvania State Card Show</h3><p>Redner's Event Center at the Reading Fightin Phils ballpark, Reading</p></div><span class="tag"></span></div>
+    </div>
+    <p class="lead" style="margin:18px 0 0">We set up at <strong>the Philly Show</strong> in Oaks every time it comes around. 2027 dates will be added as soon as they're announced.</p>
+    <div class="findtip"><strong>Spotting our table:</strong> look for the black tablecloths with green S.T.A.R. runners, the lit showcase, and the four of us in matching gear. We usually run 2–3 tables. We take <strong>cash, Venmo and PayPal</strong>.</div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>How our pricing works</h2>
+    <p class="lead">No guessing and no asking: every box and binder is color-coded. Match the color to the key and you know the price. Showcase cards are priced individually.</p>
+    <div class="key">
+      <div class="price"><div class="amt">$1</div><div class="dots"><span class="dot" style="background:#e53935"></span><span class="dot" style="background:#f48fb1"></span><span class="dot" style="background:#fb8c00"></span></div><small>Red · Pink · Orange</small></div>
+      <div class="price"><div class="amt">$2</div><div class="dots"><span class="dot" style="background:#fdd835"></span></div><small>Yellow</small></div>
+      <div class="price"><div class="amt">$3</div><div class="dots"><span class="dot" style="background:#43a047"></span></div><small>Green</small></div>
+      <div class="price"><div class="amt">$4</div><div class="dots"><span class="dot" style="background:#81d4fa"></span></div><small>Light blue</small></div>
+      <div class="price"><div class="amt">$5</div><div class="dots"><span class="dot" style="background:#8e24aa"></span><span class="dot" style="background:#111"></span><span class="dot" style="background:#1a237e"></span></div><small>Purple · Black · Navy</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about">
+    <div>
+      <h2>Our story</h2>
+      <p>S.T.A.R. is named for the four of us: <strong>S</strong>ean, <strong>T</strong>odd, <strong>A</strong>ndrew and <strong>R</strong>ick.</p>
+      <p>Sean and Todd are cousins who grew up more like brothers. Todd and Rick have been best friends since Cub Scouts at age six. Together we've shared more than 40 years of friendship and raised our families side by side. Andrew, Rick's oldest son, rounds out the crew.</p>
+      <p>We collected cards as kids. Now we're back in the hobby, collecting alongside our own children, and in March 2025 we made it official. What started as a passion project is growing one show at a time.</p>
+      <p>Our goal is simple: an organized, friendly table where collectors of every age and budget leave happy and come back.</p>
+    </div>
+    <div class="founders">
+      <div class="founder"><div class="init">S</div><h3>Sean</h3><p>Football</p></div>
+      <div class="founder"><div class="init">T</div><h3>Todd</h3><p>Basketball · Star Wars · Disney</p></div>
+      <div class="founder"><div class="init">A</div><h3>Andrew</h3><p>Pokémon</p></div>
+      <div class="founder"><div class="init">R</div><h3>Rick</h3><p>Baseball</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <h2>Shop with us online</h2>
+    <p class="lead">Can't make a show? Grab cards from our online shops, and follow along for new pulls and show announcements.</p>
+    <div class="links">
+      <a class="link" href="https://ebay.us/m/ybttUu" target="_blank" rel="noopener"><h3>eBay store</h3><p>Sports singles and more, shipped with care. 100% positive feedback.</p></a>
+      <a class="link soon" href="#" aria-disabled="true"><h3>TCGplayer <span class="soon-tag">Coming soon</span></h3><p>Pokémon and Star Wars: Unlimited singles.</p></a>
+    </div>
+    <h2 style="margin-top:44px;font-size:1.5rem">Follow us</h2>
+    <div class="links">
+      <a class="link" href="https://tiktok.com/@starcards_25" target="_blank" rel="noopener"><h3>TikTok</h3><p>@starcards_25 · rips, pulls and show days</p></a>
+      <a class="link" href="https://instagram.com/starcards_25" target="_blank" rel="noopener"><h3>Instagram</h3><p>@starcards_25</p></a>
+      <a class="link" href="https://www.facebook.com/starcards25" target="_blank" rel="noopener"><h3>Facebook</h3><p>facebook.com/starcards25</p></a>
+      <a class="link" href="https://www.youtube.com/@starcards_25" target="_blank" rel="noopener"><h3>YouTube</h3><p>@starcards_25</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions we get a lot</h2>
+    <div class="faq">
+      <details open><summary>Do you ship?</summary><p>Yes. Every card ships protected, and valuable orders go out in bubble mailers with tracking.</p></details>
+      <details><summary>Do you take want lists?</summary><p>Absolutely. Email us the players, teams or sets you're chasing, and we'll keep an eye out at shows and in our own boxes.</p></details>
+      <details><summary>Do you trade?</summary><p>Always. Bring your trade binder to the table, and let's make a deal.</p></details>
+      <details><summary>What do you take for payment?</summary><p>At shows we take cash, Venmo and PayPal.</p></details>
+      <details><summary>Do you have a store I can visit?</summary><p>Not yet. For now you'll find us at card shows and online. A shop of our own is the dream!</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Contact us</h2>
+    <p class="lead">Looking for a specific player or card? Send us your want list and we'll get back to you.</p>
+    <a class="btn primary" href="mailto:starcards2025@gmail.com">Email us</a>
+    <p style="margin-top:10px"><a href="mailto:starcards2025@gmail.com">starcards2025@gmail.com</a></p>
+    <p style="margin-top:16px;color:var(--muted)">Based in the Pottstown, PA area. We sell at shows and online only, with no storefront.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong style="color:#fff">S.T.A.R. Cards &amp; More, LLC</strong><br>Pottstown, PA area · Est. 2025</div>
+    <div>© <span id="yr">2026</span> S.T.A.R. Cards &amp; More, LLC</div>
+  </div>
+</footer>
+
+<script>
+  // Hide past shows, highlight the next one, and update the top bar.
+  (function(){
+    var today = new Date(); today.setHours(0,0,0,0);
+    var rows = document.querySelectorAll('#showList .show'), next = null;
+    rows.forEach(function(r){
+      var d = new Date(r.dataset.date + 'T23:59:59');
+      if (d < today) { r.remove(); return; }
+      if (!next) next = r;
+    });
+    if (next) {
+      next.classList.add('next');
+      next.querySelector('.tag').textContent = 'NEXT SHOW';
+      var name = next.querySelector('h3').textContent;
+      var when = next.querySelector('.m').textContent + ' ' + next.querySelector('.d').textContent;
+      document.getElementById('announce').innerHTML = 'Next show: <strong>' + name + '</strong>, ' + when + ' — <a href="#shows">see all dates</a>';
+    }
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
