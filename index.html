@@ -72,6 +72,9 @@
   .show p{margin:0;color:var(--muted);font-size:.95rem}
   .tag{font-size:.8rem;font-weight:700;color:var(--red);white-space:nowrap}
   .show.next{border:2px solid var(--red)}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+  .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);display:block}
+  @media (max-width:600px){.gallery{grid-template-columns:1fr}}
   .findtip{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px}
   .findtip strong{color:#fff}
 
@@ -186,6 +189,10 @@
       <div class="show" data-date="2027-11-28"><div class="date"><div class="m">Nov</div><div class="d">28</div><div class="w">Sun</div></div><div><h3>Pennsylvania State Card Show</h3><p>Redner's Event Center at the Reading Fightin Phils ballpark, Reading</p></div><span class="tag"></span></div>
     </div>
     <p class="lead" style="margin:18px 0 0">We set up at <strong>the Philly Show</strong> in Oaks every time it comes around. 2027 dates will be added as soon as they're announced.</p>
+    <div class="gallery">
+      <img src="images/table-angle.jpg" alt="The S.T.A.R. table: lit showcase, team-sorted baseball box, toploader rack and payment QR sign on a black tablecloth with a green runner" loading="lazy">
+      <img src="images/table-front.jpg" alt="Front view of the S.T.A.R. table with the green S.T.A.R. Cards runner and mini helmets on the back shelf" loading="lazy">
+    </div>
     <div class="findtip"><strong>Spotting our table:</strong> look for the black tablecloths with green S.T.A.R. runners, the lit showcase, and the four of us in matching gear. We usually run 2–3 tables. We take <strong>cash, Venmo and PayPal</strong>.</div>
   </div>
 </section>
