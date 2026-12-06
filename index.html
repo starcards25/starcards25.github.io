@@ -72,8 +72,8 @@
   .show p{margin:0;color:var(--muted);font-size:.95rem}
   .tag{font-size:.8rem;font-weight:700;color:var(--red);white-space:nowrap}
   .show.next{border:2px solid var(--red)}
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
-  .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);display:block}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  .gallery img,.gallery video{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);display:block}
   @media (max-width:600px){.gallery{grid-template-columns:1fr}}
   .findtip{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px}
   .findtip strong{color:#fff}
@@ -190,6 +190,7 @@
     </div>
     <p class="lead" style="margin:18px 0 0">We set up at <strong>the Philly Show</strong> in Oaks every time it comes around. 2027 dates will be added as soon as they're announced.</p>
     <div class="gallery">
+      <video src="images/table-walk.mp4" poster="images/table-walk-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Short silent video of the S.T.A.R. tables: lit showcase, team-sorted boxes, price key and binders"></video>
       <img src="images/table-angle.jpg" alt="The S.T.A.R. table: lit showcase, team-sorted baseball box, toploader rack and payment QR sign on a black tablecloth with a green runner" loading="lazy">
       <img src="images/table-front.jpg" alt="Front view of the S.T.A.R. table with the green S.T.A.R. Cards runner and mini helmets on the back shelf" loading="lazy">
     </div>
