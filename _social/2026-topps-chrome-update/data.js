@@ -21,7 +21,7 @@ const boxOrder = ['hobby', 'jumbo', 'fdi', 'delight', 'mega', 'value'];
 const boxes = {
   hobby:   { packs: '20 packs × 4 cards', autos: '1 auto', numbered: '~1.6 numbered', inserts: '~10 inserts' },
   jumbo:   { packs: '12 packs × 11 cards', autos: '2 autos', numbered: '~3.9 numbered', inserts: '~14 inserts' },
-  fdi:     { packs: '12 packs × 11 cards', autos: '3 autos', numbered: '~6.4 numbered', inserts: '~14 inserts' },
+  fdi:     { packs: '12 packs × 11 cards', autos: '3 autos, 1 is Molten Mercury /20', numbered: '~6.4 numbered', inserts: '~14 inserts' },
   delight: { packs: '1 pack × 12 cards', autos: '2 autos', numbered: '~3.1 numbered', inserts: '~2 inserts' },
   mega:    { packs: '6 packs × 7 cards', autos: 'Auto ~1 in 9 boxes', numbered: 'Numbered ~1 in 2 boxes', inserts: '~5 inserts' },
   value:   { packs: '7 packs × 4 cards', autos: 'Auto ~1 in 13 boxes', numbered: 'Numbered ~1 in 3 boxes', inserts: '~5 inserts' },
@@ -49,7 +49,7 @@ const rainbow = [
 const exclusives = [
   { box: 'hobby', items: ['Prism Refractor', 'Negative Refractor'] },
   { box: 'jumbo', label: 'Jumbo + First Day Issue', items: ['Wave Refractors', 'Aqua /199 down to Red /5'] },
-  { box: 'fdi', label: 'First Day Issue only', items: ['Molten Mercury /13', 'about 2 per box'] },
+  { box: 'fdi', label: 'First Day Issue only', items: ['Molten Mercury /13 (2 per box)', 'Molten Mercury Auto /20 (1 per box)'] },
   { box: 'delight', items: ['Geometric Refractors', 'Green /99 down to Red /5'] },
   { box: 'mega', items: ['X-Fractors', 'Blue /150 down to Black /10'] },
   { box: 'value', items: ['Raywave Refractors', 'Red White & Blue', 'Baseball Seams'] },
@@ -156,7 +156,7 @@ const retailInsert = {
   credit: 'Card images: @Topps on X',
   photos: [{ file: 'cc-misiorowski', cap: 'Jacob Misiorowski RC' }, { file: 'cc-mcgonigle', cap: 'Kevin McGonigle RC' }, { file: 'cc-wetherholt', cap: 'JJ Wetherholt RC' }],
   parallels: ['Green /99', 'Purple /75', 'Gold /50', 'Orange /25', 'Black /10', 'Red /5', 'SuperFractor 1/1'],
-  odds: { mega: '1 in 9 boxes', value: '1 in 18 boxes' },
+  odds: { mega: '1 in 10 boxes', value: '1 in 20 boxes' },
 };
 
 // The biggest autograph hits.
@@ -165,9 +165,9 @@ const bigHits = {
   kicker: 'Autographs worth the rip',
   credit: 'Card images: @Topps on X',
   items: [
-    { file: 'debut-patch-murakami', name: 'MLB Debut Patch Autographs', note: 'Every card is a 1/1 · 197 rookies · Murakami shown', badge: 'OUR CHASE',
+    { file: 'debut-patch-murakami', name: 'MLB Debut Patch Autographs', note: 'Every card is a 1/1 · 197 rookies · pulled as a redemption · Murakami shown', badge: 'OUR CHASE',
       odds: { hobby: '1 per 114 cases', jumbo: '1 per 86 cases', fdi: '1 in 684 boxes', delight: '1 per 149 cases', mega: '1 per 5,000 cases', value: '1 per 3,571 cases' } },
-    { file: 'dual-auto-alonso-ripken', name: 'Dual Autographs', note: '28 cards · Black /10, Red /5, SuperFractor 1/1 · Alonso & Ripken shown',
+    { file: 'dual-auto-alonso-ripken', name: 'Dual Autographs', note: '28 cards · numbered /25, plus Black /10, Red /5, SuperFractor 1/1 · Alonso & Ripken shown',
       odds: { hobby: '1 per 22 cases', jumbo: '1 per 17 cases', fdi: '1 in 133 boxes', delight: '1 per 29 cases', mega: '1 per 980 cases', value: '1 per 735 cases' } },
   ],
 };
