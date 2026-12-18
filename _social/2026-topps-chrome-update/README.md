@@ -52,7 +52,7 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > Our chase: Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
 >
-> Come see us at card shows across Southeastern PA. Show schedule at starcardspa.com.
+> Come see us at card shows across Southeastern PA. See where to find us at starcardspa.com.
 >
 > ⚠️ Odds are estimates from published checklists and are not guaranteed. Please verify with Topps before buying.
 >
