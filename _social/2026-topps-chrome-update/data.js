@@ -59,6 +59,8 @@ const exclusives = [
 const caseHits = [
   {
     slug: 'topps-chrome-expose', name: 'Topps Chrome Expose', tier: 'The rarest case hit', cards: 30,
+    credit: 'Card image: @swishbreaks on Instagram',
+    photos: [{ file: 'topps-chrome-expose', cap: 'Ketel Marte · numbered 01/10' }],
     blurb: 'Every copy is serial numbered to /10 or less.',
     chase: 'Judge · Soto · Wood · Griffin · McGonigle',
     parallels: ['Refractor /10', 'Red /5', 'SuperFractor 1/1'],
@@ -66,6 +68,8 @@ const caseHits = [
   },
   {
     slug: 'helix', name: 'Helix', tier: 'Case hit', cards: 10,
+    credit: 'Card image: @swishbreaks on Instagram',
+    photos: [{ file: 'helix', cap: 'Ronald Acuña Jr.' }],
     blurb: 'Sideways design wrapped in rainbow chrome ribbons. No plain version.',
     chase: 'Murakami · Bazzana · Ichiro · Griffey Jr.',
     parallels: ['Refractor', 'SuperFractor 1/1'],
@@ -82,6 +86,8 @@ const caseHits = [
   },
   {
     slug: 'major-league-minis', name: 'Major League Minis', tier: 'Case hit', cards: 10,
+    credit: 'Card image: @swishbreaks on Instagram',
+    photos: [{ file: 'major-league-minis', cap: 'Aaron Judge' }],
     blurb: 'Bobblehead style: big heads, tiny bodies.',
     parallels: ['Refractor', 'Black /10', 'Red /5', 'SuperFractor 1/1'],
     odds: { hobby: '1 per 15 cases', jumbo: '1 per 9 cases', fdi: '1 in 42 boxes', delight: '1 in 56 boxes', mega: '1 per 35 cases', value: '1 per 40 cases' },
@@ -96,6 +102,8 @@ const caseHits = [
   },
   {
     slug: 'cupfractor', name: 'Cupfractor Variation', tier: 'Case hit', cards: 12,
+    credit: 'Card image: @swishbreaks on Instagram',
+    photos: [{ file: 'cupfractor', cap: 'Drake Baldwin' }],
     blurb: 'Base card variation for last year\u2019s All-Star Rookie Cup team, with Rookie Cup logos behind the player.',
     parallels: ['Gold /50', 'Orange /25', 'Black /10', 'Red /5', 'Rose Gold 1/1'],
     odds: { hobby: '1 per 9 cases', jumbo: '1 per 22 cases', fdi: '1 in 131 boxes', delight: '1 in 97 boxes', mega: '1 per 41 cases', value: '1 per 76 cases' },
@@ -106,20 +114,22 @@ const caseHits = [
 const groups = [
   {
     title: 'Hobby-side case hits',
+    credit: 'Card images: @swishbreaks on Instagram',
     kicker: 'Hobby · Jumbo · Delight · First Day Issue only',
     items: [
-      { slug: 'locked-in', name: 'Locked In', note: 'No parallels', odds: { hobby: '1 per 3 cases', jumbo: '1 per 4 cases', fdi: '1 in 21 boxes', delight: '1 in 24 boxes' } },
-      { slug: 'radiating-rookies', name: 'Radiating Rookies', note: 'Rookies only · SuperFractor 1/1', odds: { hobby: '1 per 2 cases', jumbo: '1 per 2 cases', fdi: '1 in 16 boxes', delight: '1 in 12 boxes' } },
-      { slug: 'shadow-etch', name: 'Shadow Etch', note: 'Gold /50 down to SuperFractor 1/1', odds: { hobby: '1 per 2 cases', jumbo: '1 per 2 cases', fdi: '1 in 16 boxes', delight: '1 in 12 boxes' } },
+      { slug: 'locked-in', cap: 'Paul Skenes', name: 'Locked In', note: 'No parallels', odds: { hobby: '1 per 3 cases', jumbo: '1 per 4 cases', fdi: '1 in 21 boxes', delight: '1 in 24 boxes' } },
+      { slug: 'radiating-rookies', cap: 'Payton Tolle RC', name: 'Radiating Rookies', note: 'Rookies only · SuperFractor 1/1', odds: { hobby: '1 per 2 cases', jumbo: '1 per 2 cases', fdi: '1 in 16 boxes', delight: '1 in 12 boxes' } },
+      { slug: 'shadow-etch', cap: 'Kyle Tucker', name: 'Shadow Etch', note: 'Gold /50 down to SuperFractor 1/1', odds: { hobby: '1 per 2 cases', jumbo: '1 per 2 cases', fdi: '1 in 16 boxes', delight: '1 in 12 boxes' } },
     ],
   },
   {
     title: 'Retail-only case hits',
+    credit: 'Card images: @swishbreaks on Instagram',
     kicker: 'Mega · Value boxes only',
     items: [
-      { slug: 'celebracion', name: 'Celebracion', note: 'Green /99 down to SuperFractor 1/1', odds: { mega: '1 per 3 cases', value: '1 per 3 cases' } },
-      { slug: 'paradox', name: 'Paradox', note: 'SuperFractor 1/1', odds: { mega: '1 per 4 cases', value: '1 per 4 cases' } },
-      { slug: 'glass-canvas', name: 'Glass Canvas', note: 'SuperFractor 1/1', odds: { mega: '1 per 17 cases', value: '1 per 16 cases' } },
+      { slug: 'celebracion', cap: 'Athletics, 1/1 shown', name: 'Celebracion', note: 'Green /99 down to SuperFractor 1/1', odds: { mega: '1 per 3 cases', value: '1 per 3 cases' } },
+      { slug: 'paradox', cap: 'James Wood', name: 'Paradox', note: 'SuperFractor 1/1', odds: { mega: '1 per 4 cases', value: '1 per 4 cases' } },
+      { slug: 'glass-canvas', cap: 'Juan Soto', name: 'Glass Canvas', note: 'SuperFractor 1/1', odds: { mega: '1 per 17 cases', value: '1 per 16 cases' } },
     ],
   },
 ];

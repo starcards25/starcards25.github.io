@@ -13,7 +13,7 @@ Photos of our own pulls come from `images/pulls/` on the website.
 Every slide with a Topps image shows a credit line (set `credit` in `data.js`).
 Topps' images are not committed: this repository is public. Keep your own copies.
 Save each image into `photos/` under the name below. `.jpg`, `.png` and `.webp` all work.
-Cards without a photo show a labeled dashed box.
+Cards without a photo show a labeled dashed box. All 12 case hits now have photos (Topps on X, swishbreaks on Instagram).
 
 | Slide | File name |
 |---|---|
@@ -47,7 +47,7 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > ⚠️ Odds are estimates from published checklists and are not guaranteed. Please verify with Topps before buying.
 >
-> 📸 Card images courtesy of @Topps on X. Mickey SuperFractor photo from an eBay listing, shared by @Topps.
+> 📸 Card images courtesy of @Topps on X and @swishbreaks on Instagram. Mickey SuperFractor photo from an eBay listing, shared by @Topps.
 >
 > #ToppsChrome #ChromeUpdate #BaseballCards #TheHobby #CaseHit #SportsCards #Refractor #CardBreaks
 

@@ -104,6 +104,8 @@ h1.md{font-size:68px}
 .big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
 .credit{font-size:18px;color:#8fa3c9;font-style:italic;margin-top:-10px}
 .disclaimer{font-size:17px;color:#8fa3c9;margin-top:-14px;margin-bottom:-14px}
+.ti{grid-template-columns:34% 1fr}.ti .pm{width:100%;height:100%;justify-content:center}.ti .pm img.card-img{max-width:100%;max-height:100%}
+.pc{font-size:20px;color:#d7e2f7;font-weight:600;margin-top:2px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
@@ -182,8 +184,8 @@ function slides() {
 
   D.groups.forEach((g) => s.push(() => `${top}<div><div class="kicker">${esc(g.kicker)}</div><h1 class="md">${esc(g.title)}</h1></div>
     <div class="trio">${g.items.map((it) => `<div class="ti"><div class="pm">${photo(it.slug, it.name)}</div><div>
-      <h3>${esc(it.name)}</h3><div class="nt">${esc(it.note)}</div>
-      <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>`));
+      <h3>${esc(it.name)}</h3>${it.cap ? `<div class="pc">${esc(it.cap)}</div>` : ''}<div class="nt">${esc(it.note)}</div>
+      <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>${creditLine(g.credit)}`));
 
   const B = D.bigHits;
   s.push(() => `${top}<div><div class="kicker">${esc(B.kicker)}</div><h1 class="md">${esc(B.title)}</h1></div>
