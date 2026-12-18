@@ -10,6 +10,7 @@ Photos of our own pulls come from `images/pulls/` on the website.
 
 ## Adding the Topps photos
 
+Every slide with a Topps image shows a credit line (set `credit` in `data.js`).
 Topps' images are not committed: this repository is public. Keep your own copies.
 Save each image into `photos/` under the name below. `.jpg`, `.png` and `.webp` all work.
 Cards without a photo show a labeled dashed box.
@@ -43,6 +44,8 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 > Swipe for the full parallel rainbow, what's in every box and where each case hit can be pulled 👉
 >
 > Our chase? Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
+>
+> 📸 Card images courtesy of @Topps on X. Mickey SuperFractor photo from an eBay listing, shared by @Topps.
 >
 > #ToppsChrome #ChromeUpdate #BaseballCards #TheHobby #CaseHit #SportsCards #Refractor #CardBreaks
 

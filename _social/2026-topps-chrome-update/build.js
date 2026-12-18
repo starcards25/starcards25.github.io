@@ -102,6 +102,7 @@ h1.md{font-size:68px}
 .pf figcaption:empty{display:none}
 .badge{display:inline-block;margin-right:10px;vertical-align:middle;background:#ff2a48;color:#fff;font-weight:900;font-size:20px;letter-spacing:.14em;padding:6px 14px;border-radius:999px;box-shadow:0 0 20px rgba(255,42,72,.7);white-space:nowrap}
 .big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
+.credit{font-size:18px;color:#8fa3c9;font-style:italic;margin-top:-10px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
@@ -109,6 +110,8 @@ h1.md{font-size:68px}
 .story .rows{flex:1;justify-content:space-evenly;gap:0}.story .row{padding:14px 14px}.story .row .n,.story .row .r{font-size:32px}.story .row .q{font-size:27px}
 .story .tile p{font-size:26px}.story .tile h3{font-size:34px}
 `;
+
+const creditLine = (c) => (c ? `<div class="credit">${esc(c)}</div>` : '');
 
 function shell(inner, i, n, sizeName) {
   const [w, h] = SIZES[sizeName];
@@ -164,7 +167,7 @@ function slides() {
     <div class="blurb">${esc(R.blurb)}</div>
     <div class="media">${photoSet(R.photos)}</div>
     <div class="chips">${R.parallels.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
-    ${oddsGrid(R.odds)}`);
+    ${oddsGrid(R.odds)}${creditLine(R.credit)}`);
 
   D.caseHits.forEach((c, idx) => s.push(() => `${top}
     <div><div class="kicker">${esc(c.tier)} · ${c.cards} cards</div><h1 class="md">${esc(c.name)}</h1></div>
@@ -172,7 +175,7 @@ function slides() {
     <div class="media">${c.photos ? photoSet(c.photos) : photo(c.slug, c.name)}</div>
     <div class="chips">${c.parallels.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
     ${c.chase ? `<div class="chase"><b>Chase</b>${esc(c.chase)}</div>` : ''}
-    ${oddsGrid(c.odds)}`));
+    ${oddsGrid(c.odds)}${creditLine(c.credit)}`));
 
   D.groups.forEach((g) => s.push(() => `${top}<div><div class="kicker">${esc(g.kicker)}</div><h1 class="md">${esc(g.title)}</h1></div>
     <div class="trio">${g.items.map((it) => `<div class="ti"><div class="pm">${photo(it.slug, it.name)}</div><div>
@@ -182,7 +185,7 @@ function slides() {
   const B = D.bigHits;
   s.push(() => `${top}<div><div class="kicker">${esc(B.kicker)}</div><h1 class="md">${esc(B.title)}</h1></div>
     <div class="trio">${B.items.map((it) => `<div class="ti big2"><div class="pm">${photoSet([{ file: it.file, cap: '', badge: it.badge }])}</div><div>
-      <h3>${esc(it.name)}</h3><div class="nt">${esc(it.note)}</div>${oddsGrid(it.odds)}</div></div>`).join('')}</div>`);
+      <h3>${esc(it.name)}</h3><div class="nt">${esc(it.note)}</div>${oddsGrid(it.odds)}</div></div>`).join('')}</div>${creditLine(B.credit)}`);
 
   s.push(() => `<div class="center"><img class="logo" src="file://${ROOT}/star-logo-stacked.webp">
     <div class="kicker">Our chase</div>
