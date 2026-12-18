@@ -1,0 +1,5 @@
+# S.T.A.R. Cards & More: all search engines and AI assistants are welcome to read this site.
+User-agent: *
+Allow: /
+
+Sitemap: https://starcardspa.com/sitemap.xml
