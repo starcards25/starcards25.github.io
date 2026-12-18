@@ -73,4 +73,28 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > #toppschrome #baseballcards #sportscards #cardtok #thehobby
 
+## Facebook caption
+
+> 2026 Topps Chrome Update is here! We put together a full breakdown of the set: every case hit, the hidden short prints, the big autos, and which boxes you can actually pull them from. 🔥
+>
+> What's inside:
+> 📦 What comes in each box: Hobby, Jumbo, First Day Issue, Delight, Mega and Value
+> 🌈 The full parallel rainbow and the box exclusives
+> 🃏 Inserts, parallels and autos we've pulled from retail so far
+> 💎 All 6 case hits, with odds for each box type
+> 👀 Short prints that look like base. Flip the card over and check the code at the bottom: All-Star Game SSPs end in 338, Rookie SSPs end in 340
+> ✍️ The biggest hits: MLB Debut Patch Autos (every one a 1/1) and Dual Autos
+>
+> The toughest pull is Topps Chrome Expose. Every copy is numbered /10 or less, about 1 per 62 Hobby cases. If you mostly buy retail, Celebracion, Paradox and Glass Canvas are only in Mega and Value boxes.
+>
+> Our chase: Bryce Harper's "Bam Bam" Alter Ego (had to be a Phillie) and any 1/1 MLB Debut Patch Auto. What are you chasing? Let us know in the comments, and share this with whoever you rip packs with.
+>
+> Find us at card shows across Southeastern PA: https://starcardspa.com
+>
+> ⚠️ Odds are estimates from published checklists and are not guaranteed. Please verify with Topps before buying.
+>
+> 📸 Card images courtesy of Topps (from their X account) and Swish Breaks (@swishbreaks on Instagram). Mickey SuperFractor photo from an eBay listing, shared by Topps.
+>
+> #ToppsChrome #BaseballCards #TheHobby
+
 Every slide carries a disclaimer: odds are estimates from published checklists, not guarantees, and should be verified with Topps.
