@@ -15,6 +15,13 @@ const SIZES = { carousel: [1080, 1350], story: [1080, 1920] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+function photoSet(list) {
+  return list.map((p) => {
+    const f = ['png', 'jpg', 'jpeg', 'webp'].map((e) => path.join(PHOTOS, `${p.file}.${e}`)).find((x) => fs.existsSync(x));
+    return `<figure class="pf"><img class="card-img" src="file://${f}"><figcaption>${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ''}${esc(p.cap)}</figcaption></figure>`;
+  }).join('');
+}
+
 function photo(slug, label) {
   for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
     const f = path.join(PHOTOS, `${slug}.${ext}`);
@@ -89,6 +96,12 @@ h1.md{font-size:68px}
 .pgrid b{font-size:26px;font-weight:900}.pgrid span{font-size:20px;color:#d7e2f7}.pgrid em{font-style:normal;font-size:19px;color:#ffcf5a;font-weight:700}
 .ti .pm img.card-img{max-height:100%;border-radius:8px}
 .ti h3.sm{font-size:34px}
+.pf{position:relative;height:100%;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:1}
+.pf img{flex:none;width:auto;height:auto;min-height:0;max-height:calc(100% - 40px);max-width:100%}
+.pf figcaption{font-size:22px;font-weight:700;color:#d7e2f7;text-align:center}
+.pf figcaption:empty{display:none}
+.badge{display:inline-block;margin-right:10px;vertical-align:middle;background:#ff2a48;color:#fff;font-weight:900;font-size:20px;letter-spacing:.14em;padding:6px 14px;border-radius:999px;box-shadow:0 0 20px rgba(255,42,72,.7);white-space:nowrap}
+.big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
@@ -146,10 +159,17 @@ function slides() {
       <h3>${esc(it.card)}</h3><div class="nt">${esc(it.player)} · ${esc(it.note)}</div>
       <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>`);
 
+  const R = D.retailInsert;
+  s.push(() => `${top}<div><div class="kicker">${esc(R.kicker)}</div><h1 class="md">${esc(R.name)}</h1></div>
+    <div class="blurb">${esc(R.blurb)}</div>
+    <div class="media">${photoSet(R.photos)}</div>
+    <div class="chips">${R.parallels.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
+    ${oddsGrid(R.odds)}`);
+
   D.caseHits.forEach((c, idx) => s.push(() => `${top}
     <div><div class="kicker">${esc(c.tier)} · ${c.cards} cards</div><h1 class="md">${esc(c.name)}</h1></div>
     <div class="blurb">${esc(c.blurb)}</div>
-    <div class="media">${photo(c.slug, c.name)}</div>
+    <div class="media">${c.photos ? photoSet(c.photos) : photo(c.slug, c.name)}</div>
     <div class="chips">${c.parallels.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
     ${c.chase ? `<div class="chase"><b>Chase</b>${esc(c.chase)}</div>` : ''}
     ${oddsGrid(c.odds)}`));
@@ -159,8 +179,15 @@ function slides() {
       <h3>${esc(it.name)}</h3><div class="nt">${esc(it.note)}</div>
       <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>`));
 
+  const B = D.bigHits;
+  s.push(() => `${top}<div><div class="kicker">${esc(B.kicker)}</div><h1 class="md">${esc(B.title)}</h1></div>
+    <div class="trio">${B.items.map((it) => `<div class="ti big2"><div class="pm">${photoSet([{ file: it.file, cap: '', badge: it.badge }])}</div><div>
+      <h3>${esc(it.name)}</h3><div class="nt">${esc(it.note)}</div>${oddsGrid(it.odds)}</div></div>`).join('')}</div>`);
+
   s.push(() => `<div class="center"><img class="logo" src="file://${ROOT}/star-logo-stacked.webp">
-    <h1 class="md">Which one are you chasing?</h1>
+    <div class="kicker">Our chase</div>
+    <div class="big">Bryce Harper "Bam Bam" Alter Ego<br>+ any 1/1 MLB Debut Patch Auto</div>
+    <h1 class="md">What's yours?</h1>
     <div class="big">Tell us in the comments.<br>Save this post for your next rip.</div>
     <div class="kicker">Find us at card shows across SE Pennsylvania</div></div>`);
   return s;

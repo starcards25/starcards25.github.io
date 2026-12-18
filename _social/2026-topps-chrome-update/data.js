@@ -73,6 +73,7 @@ const caseHits = [
   },
   {
     slug: 'alter-ego-super-heroes', name: 'Alter Ego Super Heroes', tier: 'Case hit', cards: 10,
+    photos: [{ file: 'alter-ego-harper', cap: 'Bryce Harper "Bam Bam"', badge: 'OUR CHASE' }, { file: 'alter-ego-anthony', cap: 'Roman Anthony "Roman Empire"' }],
     blurb: 'Comic-book art: each player drawn as his own superhero.',
     chase: 'Trout · Griffey Jr. · Ortiz · Rivera · Harper',
     parallels: ['Refractor', 'SuperFractor 1/1'],
@@ -85,7 +86,8 @@ const caseHits = [
     odds: { hobby: '1 per 15 cases', jumbo: '1 per 9 cases', fdi: '1 in 42 boxes', delight: '1 in 56 boxes', mega: '1 per 35 cases', value: '1 per 40 cases' },
   },
   {
-    slug: 'mickey-and-friends-away-jersey', name: 'Mickey & Friends Away Jersey', tier: 'Case hit', cards: 30,
+    slug: 'mickey-and-friends-away-jersey', name: 'Mickey & Friends', tier: 'Case hit · Away Jersey', cards: 30,
+    photos: [{ file: 'mickey-and-friends-away-jersey', cap: 'Mickey Mouse Brewers SuperFractor 1/1' }],
     blurb: 'Mickey, Goofy and Donald suited up in MLB away uniforms.',
     parallels: ['Black /10', 'Red /5', 'SuperFractor 1/1'],
     odds: { hobby: '1 per 12 cases', jumbo: '1 per 7 cases', fdi: '1 in 42 boxes', delight: '1 in 82 boxes', mega: '1 per 41 cases', value: '1 per 32 cases' },
@@ -144,4 +146,26 @@ const pulls = {
   },
 };
 
-module.exports = { pulls, set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };
+// Retail-only insert, shown with Topps preview images.
+const retailInsert = {
+  name: 'Chromatic Cornerstones', cards: 25,
+  kicker: 'Retail-only insert · 25 cards',
+  blurb: 'Rookies and stars framed in rainbow chrome. Only in Mega and Value boxes.',
+  photos: [{ file: 'cc-misiorowski', cap: 'Jacob Misiorowski RC' }, { file: 'cc-mcgonigle', cap: 'Kevin McGonigle RC' }, { file: 'cc-wetherholt', cap: 'JJ Wetherholt RC' }],
+  parallels: ['Green /99', 'Purple /75', 'Gold /50', 'Orange /25', 'Black /10', 'Red /5', 'SuperFractor 1/1'],
+  odds: { mega: '1 in 9 boxes', value: '1 in 18 boxes' },
+};
+
+// The biggest autograph hits.
+const bigHits = {
+  title: 'The biggest hits',
+  kicker: 'Autographs worth the rip',
+  items: [
+    { file: 'debut-patch-murakami', name: 'MLB Debut Patch Autographs', note: 'Every card is a 1/1 · 197 rookies · Murakami shown', badge: 'OUR CHASE',
+      odds: { hobby: '1 per 114 cases', jumbo: '1 per 86 cases', fdi: '1 in 684 boxes', delight: '1 per 149 cases', mega: '1 per 5,000 cases', value: '1 per 3,571 cases' } },
+    { file: 'dual-auto-alonso-ripken', name: 'Dual Autographs', note: '28 cards · Black /10, Red /5, SuperFractor 1/1 · Alonso & Ripken shown',
+      odds: { hobby: '1 per 22 cases', jumbo: '1 per 17 cases', fdi: '1 in 133 boxes', delight: '1 per 29 cases', mega: '1 per 980 cases', value: '1 per 735 cases' } },
+  ],
+};
+
+module.exports = { retailInsert, bigHits, pulls, set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };

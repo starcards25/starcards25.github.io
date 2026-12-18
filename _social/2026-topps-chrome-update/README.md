@@ -4,18 +4,23 @@
 - `out/carousel/`: 1080x1350 PNGs for an Instagram or Facebook carousel
 - `out/story/` and `out/chrome-update-reel.mp4`: 1080x1920 versions and a ~40 second video for TikTok and Reels
 
-Slides: cover · what's in each box · base parallel rainbow · box-exclusive parallels · 6 case hits, one slide each · hobby-side case hits · retail-only case hits · call to action.
+Slides (17): cover · what's in each box · base parallel rainbow · box-exclusive parallels · our retail insert pulls · our retail parallel and auto pulls · Chromatic Cornerstones (retail-only insert) · 6 case hits, one slide each · hobby-side case hits · retail-only case hits · biggest hits (Debut Patch autos, dual autos) · our chase / call to action.
+
+Photos of our own pulls come from `images/pulls/` on the website.
 
 ## Adding the Topps photos
 
+Topps' images are not committed: this repository is public. Keep your own copies.
 Save each image into `photos/` under the name below. `.jpg`, `.png` and `.webp` all work.
 Cards without a photo show a labeled dashed box.
 
 | Slide | File name |
 |---|---|
+| Alter Ego (two photos) | `alter-ego-harper`, `alter-ego-anthony` |
+| Chromatic Cornerstones | `cc-misiorowski`, `cc-mcgonigle`, `cc-wetherholt` |
+| Biggest hits | `debut-patch-murakami`, `dual-auto-alonso-ripken` |
 | Topps Chrome Expose | `topps-chrome-expose` |
 | Helix | `helix` |
-| Alter Ego Super Heroes | `alter-ego-super-heroes` |
 | Major League Minis | `major-league-minis` |
 | Mickey & Friends Away Jersey | `mickey-and-friends-away-jersey` |
 | Cupfractor Variation | `cupfractor` |
@@ -37,7 +42,7 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > Swipe for the full parallel rainbow, what's in every box and where each case hit can be pulled 👉
 >
-> Which one are you chasing? Drop it below 👇 and save this for your next rip.
+> Our chase? Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
 >
 > #ToppsChrome #ChromeUpdate #BaseballCards #TheHobby #CaseHit #SportsCards #Refractor #CardBreaks
 
