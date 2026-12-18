@@ -10,6 +10,7 @@ const D = require('./data');
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'out');
 const PHOTOS = path.join(ROOT, 'photos');
+const PULLS = path.join(ROOT, '..', '..', 'images', 'pulls');
 const SIZES = { carousel: [1080, 1350], story: [1080, 1920] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -80,6 +81,14 @@ h1.md{font-size:68px}
 .ti h3{font-size:40px;font-weight:900}.ti .nt{font-size:21px;color:#ffcf5a;font-weight:700;margin:4px 0 10px}
 .ti .ol{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:22px}.ti .ol span{color:#9fc4ff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:17px;display:block}
 .ti .ol div{font-weight:700}
+.pgrid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px}
+.pgrid figure{min-height:0;display:flex;flex-direction:column;gap:8px}
+.pimg{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.pimg img{max-height:100%;max-width:100%;object-fit:contain;border-radius:10px;box-shadow:0 0 30px rgba(43,140,255,.4)}
+.pgrid figcaption{text-align:center;display:flex;flex-direction:column;gap:2px}
+.pgrid b{font-size:26px;font-weight:900}.pgrid span{font-size:20px;color:#d7e2f7}.pgrid em{font-style:normal;font-size:19px;color:#ffcf5a;font-weight:700}
+.ti .pm img.card-img{max-height:100%;border-radius:8px}
+.ti h3.sm{font-size:34px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
@@ -126,6 +135,16 @@ function slides() {
 
   s.push(() => `${top}<div class="kicker">Only in certain boxes</div><h1 class="md">Box-exclusive parallels</h1>
     <div class="tiles">${D.exclusives.map((e) => `<div class="tile"><h3>${esc(e.label || D.boxNames[e.box])}</h3><p>${e.items.map(esc).join('<br>')}</p></div>`).join('')}</div>`);
+
+  const P = D.pulls;
+  s.push(() => `${top}<div><div class="kicker">${esc(P.inserts.kicker)}</div><h1 class="md">${esc(P.inserts.title)}</h1></div>
+    <div class="pgrid">${P.inserts.items.map((it) => `<figure><div class="pimg"><img src="file://${PULLS}/${it.img}.webp"></div>
+      <figcaption><b>${esc(it.card)}</b><span>${esc(it.player)}</span><em>${esc(it.odds)}</em></figcaption></figure>`).join('')}</div>
+    <div class="note">${esc(P.inserts.note)}</div>`);
+  s.push(() => `${top}<div><div class="kicker">${esc(P.hits.kicker)}</div><h1 class="md">${esc(P.hits.title)}</h1></div>
+    <div class="trio">${P.hits.items.map((it) => `<div class="ti"><div class="pm"><img class="card-img" src="file://${PULLS}/${it.img}.webp"></div><div>
+      <h3>${esc(it.card)}</h3><div class="nt">${esc(it.player)} · ${esc(it.note)}</div>
+      <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>`);
 
   D.caseHits.forEach((c, idx) => s.push(() => `${top}
     <div><div class="kicker">${esc(c.tier)} · ${c.cards} cards</div><h1 class="md">${esc(c.name)}</h1></div>

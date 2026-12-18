@@ -120,4 +120,28 @@ const groups = [
   },
 ];
 
-module.exports = { set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };
+// Real pulls from STAR Cards retail rips. Photos come from the website's images/pulls folder.
+const pulls = {
+  inserts: {
+    title: 'Inserts we pulled from retail',
+    kicker: 'From our Mega & Value rips',
+    items: [
+      { img: 'konnor-griffin-wrecking-crew', player: 'Konnor Griffin RC', card: 'Wrecking Crew', odds: '~1 per Mega or Value box' },
+      { img: 'aaron-judge-autumn', player: 'Aaron Judge', card: 'Autumn Ascensions', odds: '~1 per Mega or Value box' },
+      { img: 'sal-stewart-diamond', player: 'Sal Stewart RC', card: 'Diamond Impact', odds: '~1 per Mega or Value box' },
+      { img: 'howard-schwarber-past-present', player: 'Ryan Howard / Kyle Schwarber', card: 'Past to Present', odds: '1 in 2 Mega or Value boxes' },
+    ],
+    note: 'Wrecking Crew, Autumn Ascensions and Diamond Impact also come in Green /99, Purple /75 and Gold /50.',
+  },
+  hits: {
+    title: 'Parallels & autos we pulled',
+    kicker: 'From our Mega & Value rips',
+    items: [
+      { img: 'ryan-ward-gold-rc', player: 'Ryan Ward RC', card: 'Gold X-Fractor /50', note: 'Mega exclusive', odds: { mega: '1 in 37 boxes' } },
+      { img: 'cole-wilcox-aqua-auto', player: 'Cole Wilcox RC', card: 'Aqua Refractor Auto /199', note: 'Rookie autograph', odds: { mega: 'Any auto ~1 in 9 boxes', value: 'Any auto ~1 in 13 boxes' } },
+      { img: 'ryan-weiss-blue-auto', player: 'Ryan Weiss RC', card: 'Blue Refractor Auto /150', note: 'Rookie autograph', odds: { mega: 'Any auto ~1 in 9 boxes', value: 'Any auto ~1 in 13 boxes' } },
+    ],
+  },
+};
+
+module.exports = { pulls, set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };
