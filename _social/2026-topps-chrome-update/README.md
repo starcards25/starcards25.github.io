@@ -38,18 +38,26 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 
 ## Caption
 
-> 2026 Topps Chrome Update is here, and these are the case hits worth chasing 🔥
+> 2026 Topps Chrome Update is out. Here's every case hit, short print and big auto, and which boxes they come in 🔥
 >
-> Topps Chrome Expose is the toughest pull in the set: every copy is numbered /10 or less, about 1 per 62 Hobby cases. Retail gets its own exclusives too: Celebracion, Paradox and Glass Canvas only come in Mega and Value boxes.
+> Swipe through 18 slides 👉
+> 📦 What's in each box: Hobby, Jumbo, First Day Issue, Delight, Mega and Value
+> 🌈 The full parallel rainbow, plus box exclusives
+> 🃏 Inserts, parallels and autos we pulled from retail
+> 💎 All 6 case hits, with odds by box type
+> 👀 Short prints hiding in the base set. Check the code on the back: All-Star Game SSPs end in 338, Rookie SSPs end in 340
+> ✍️ The biggest hits: MLB Debut Patch Autos (every one a 1/1) and Dual Autos
 >
-> Swipe for the full parallel rainbow, what's in every box and where each case hit can be pulled 👉
+> Toughest pull in the set? Topps Chrome Expose: every copy is numbered /10 or less, about 1 per 62 Hobby cases. Retail fans get their own exclusives too: Celebracion, Paradox and Glass Canvas only come in Mega and Value boxes.
 >
-> Our chase? Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
+> Our chase: Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
+>
+> Come see us at card shows across Southeastern PA. Show schedule at starcardspa.com.
 >
 > ⚠️ Odds are estimates from published checklists and are not guaranteed. Please verify with Topps before buying.
 >
 > 📸 Card images courtesy of @Topps on X and @swishbreaks on Instagram. Mickey SuperFractor photo from an eBay listing, shared by @Topps.
 >
-> #ToppsChrome #ChromeUpdate #BaseballCards #TheHobby #CaseHit #SportsCards #Refractor #CardBreaks
+> #ToppsChrome #ChromeUpdate #2026ToppsChrome #BaseballCards #TheHobby #CaseHit #ShortPrint #Refractor #SportsCards #CardCollecting #RetailRips #PhilliesCards #PACardShow
 
 Every slide carries a disclaimer: odds are estimates from published checklists, not guarantees, and should be verified with Topps.
