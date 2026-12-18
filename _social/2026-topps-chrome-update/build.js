@@ -234,11 +234,11 @@ function slides() {
   console.log(`Rendered ${list.length} slides`);
 
   if (!noVideo) {
-    // Cover and closing slide 2.5s each; the rest share the time left so the
+    // Cover and closing slide 1.5s each; the rest share the time left so the
     // video runs TARGET seconds. 0.5s slide transition, 1080x1920 H.264.
     const dir = path.join(OUT, 'story');
     const pngs = fs.readdirSync(dir).filter((f) => f.endsWith('.png')).sort();
-    const TARGET = 59.9, fade = 0.5, edge = 2.5, n = pngs.length;
+    const TARGET = 59.9, fade = 0.5, edge = 1.5, n = pngs.length;
     const mid = (TARGET + fade * (n - 1) - 2 * edge) / (n - 2);
     const durs = pngs.map((_, i) => (i === 0 || i === n - 1 ? edge : mid));
     const args = ['-y'];
