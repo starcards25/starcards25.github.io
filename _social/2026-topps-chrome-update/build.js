@@ -100,6 +100,7 @@ h1.md{font-size:68px}
 .pf img{flex:none;width:auto;height:auto;min-height:0;max-height:calc(100% - 40px);max-width:100%}
 .pf figcaption{font-size:22px;font-weight:700;color:#d7e2f7;text-align:center}
 .pf figcaption:empty{display:none}
+.story .sp{flex-direction:column;gap:16px}.story .sp .pf{height:auto;flex:1;min-height:0;width:100%}.story .sp .pf img{max-height:calc(100% - 40px)}
 .badge{display:inline-block;margin-right:10px;vertical-align:middle;background:#ff2a48;color:#fff;font-weight:900;font-size:20px;letter-spacing:.14em;padding:6px 14px;border-radius:999px;box-shadow:0 0 20px rgba(255,42,72,.7);white-space:nowrap}
 .big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
 .credit{font-size:18px;color:#8fa3c9;font-style:italic;margin-top:-10px}
@@ -190,7 +191,7 @@ function slides() {
   const SP = D.shortPrints;
   s.push(() => `${top}<div><div class="kicker">${esc(SP.kicker)}</div><h1 class="md">${esc(SP.title)}</h1></div>
     <div class="blurb">${esc(SP.blurb)}</div>
-    <div class="media">${photoSet(SP.photos)}</div>
+    <div class="media sp">${photoSet(SP.photos)}</div>
     <div class="chips">${SP.chips.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
     <div class="credit" style="font-style:normal;margin-top:0">${esc(SP.note)}</div>
     ${oddsGrid(SP.odds)}${creditLine(SP.credit)}`);
