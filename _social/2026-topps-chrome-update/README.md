@@ -45,8 +45,10 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > Our chase? Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
 >
+> ⚠️ Odds are estimates from published checklists and are not guaranteed. Please verify with Topps before buying.
+>
 > 📸 Card images courtesy of @Topps on X. Mickey SuperFractor photo from an eBay listing, shared by @Topps.
 >
 > #ToppsChrome #ChromeUpdate #BaseballCards #TheHobby #CaseHit #SportsCards #Refractor #CardBreaks
 
-Odds are Topps' published odds, rounded. Individual boxes vary.
+Every slide carries a disclaimer: odds are estimates from published checklists, not guarantees, and should be verified with Topps.

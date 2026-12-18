@@ -103,6 +103,7 @@ h1.md{font-size:68px}
 .badge{display:inline-block;margin-right:10px;vertical-align:middle;background:#ff2a48;color:#fff;font-weight:900;font-size:20px;letter-spacing:.14em;padding:6px 14px;border-radius:999px;box-shadow:0 0 20px rgba(255,42,72,.7);white-space:nowrap}
 .big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
 .credit{font-size:18px;color:#8fa3c9;font-style:italic;margin-top:-10px}
+.disclaimer{font-size:17px;color:#8fa3c9;margin-top:-14px;margin-bottom:-14px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
@@ -117,6 +118,7 @@ function shell(inner, i, n, sizeName) {
   const [w, h] = SIZES[sizeName];
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{--w:${w}px;--h:${h}px}${css}</style></head>
 <body class="${sizeName}"><div class="frame"></div><div class="slide">${inner}
+<div class="disclaimer">Odds are estimates from published checklists, not guarantees. Verify with Topps.</div>
 <div class="foot"><span>starcardspa.com</span><span>${i} / ${n}</span></div></div></body></html>`;
 }
 
@@ -135,13 +137,14 @@ function slides() {
     <div class="kicker">New release · ${esc(D.set.release)}</div>
     <h1>${esc(D.set.name)} ${esc(D.set.sport)}</h1>
     <div class="big">Case hits, parallels &amp; odds:<br>what to chase and where to find it</div>
-    <div class="swipe">SWIPE →</div></div>`);
+    <div class="swipe">SWIPE →</div>
+    <div class="note">All odds are estimates, not guarantees.<br>Always verify with Topps before you buy.</div></div>`);
 
   s.push(() => `${top}<div class="kicker">Know your boxes</div><h1 class="md">What's in each box</h1>
     <div class="tiles">${D.boxOrder.map((k) => {
       const b = D.boxes[k];
       return `<div class="tile"><h3>${D.boxNames[k]}</h3><p>${esc(b.packs)}<br>${esc(b.autos)}<br>${esc(b.numbered)} · ${esc(b.inserts)}</p></div>`;
-    }).join('')}</div><div class="note">Per-box averages from Topps' published odds. Your box may vary.</div>`);
+    }).join('')}</div><div class="note">Per-box averages from published odds. Every box is different.</div>`);
 
   s.push(() => `${top}<div class="kicker">The base rainbow · every format</div><h1 class="md">Parallels &amp; Hobby odds</h1>
     <div class="rows">${D.rainbow.map((r) => `<div class="row"><div class="sw" style="background:${r.color}"></div>
