@@ -234,19 +234,23 @@ function slides() {
   console.log(`Rendered ${list.length} slides`);
 
   if (!noVideo) {
-    // 3.5s per slide, 0.5s crossfade between slides, 1080x1920 H.264.
+    // Cover and closing slide 2.5s each; the rest share the time left so the
+    // video runs TARGET seconds. 0.5s slide transition, 1080x1920 H.264.
     const dir = path.join(OUT, 'story');
     const pngs = fs.readdirSync(dir).filter((f) => f.endsWith('.png')).sort();
-    const per = 3.5, fade = 0.5;
+    const TARGET = 59.9, fade = 0.5, edge = 2.5, n = pngs.length;
+    const mid = (TARGET + fade * (n - 1) - 2 * edge) / (n - 2);
+    const durs = pngs.map((_, i) => (i === 0 || i === n - 1 ? edge : mid));
     const args = ['-y'];
-    pngs.forEach((p) => args.push('-loop', '1', '-t', String(per), '-i', path.join(dir, p)));
-    let filter = '', last = '[0:v]';
-    for (let i = 1; i < pngs.length; i++) {
-      const out = i === pngs.length - 1 ? '[v]' : `[x${i}]`;
-      filter += `${last}[${i}:v]xfade=transition=slideleft:duration=${fade}:offset=${(per - fade) * i}${out};`;
+    pngs.forEach((p, i) => args.push('-loop', '1', '-t', durs[i].toFixed(4), '-i', path.join(dir, p)));
+    let filter = '', last = '[0:v]', start = 0;
+    for (let i = 1; i < n; i++) {
+      start += durs[i - 1] - fade;
+      const out = i === n - 1 ? '[v]' : `[x${i}]`;
+      filter += `${last}[${i}:v]xfade=transition=slideleft:duration=${fade}:offset=${start.toFixed(4)}${out};`;
       last = out;
     }
-    args.push('-filter_complex', filter.replace(/;$/, ''), '-map', '[v]', '-r', '30', '-pix_fmt', 'yuv420p',
+    args.push('-filter_complex', filter.replace(/;$/, ''), '-map', '[v]', '-t', String(TARGET), '-r', '30', '-pix_fmt', 'yuv420p',
       '-c:v', 'libx264', '-crf', '20', path.join(OUT, 'chrome-update-reel.mp4'));
     execFileSync('ffmpeg', args, { stdio: 'ignore' });
     console.log('Video: out/chrome-update-reel.mp4');
