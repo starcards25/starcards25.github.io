@@ -60,4 +60,17 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > #ToppsChrome #ChromeUpdate #2026ToppsChrome #BaseballCards #TheHobby #CaseHit #ShortPrint #Refractor #SportsCards #CardCollecting #RetailRips #PhilliesCards #PACardShow
 
+## TikTok caption
+
+> Every case hit in 2026 Topps Chrome Update, and which boxes you can pull them from 🔥 Pause on any slide for the odds.
+>
+> Hidden short prints: check the code on the back. All-Star Game SSPs end in 338, Rookie SSPs end in 340 👀
+>
+> Our chase is the Bryce Harper "Bam Bam" Alter Ego. What's yours? 👇
+>
+> ⚠️ Odds are estimates from published checklists, not guarantees. Verify with Topps.
+> 📸 Card images: @Topps (X), @swishbreaks (Instagram), Mickey SuperFractor photo from an eBay listing shared by Topps.
+>
+> #toppschrome #baseballcards #sportscards #cardtok #thehobby
+
 Every slide carries a disclaimer: odds are estimates from published checklists, not guarantees, and should be verified with Topps.
