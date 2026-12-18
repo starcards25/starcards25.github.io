@@ -187,6 +187,14 @@ function slides() {
       <h3>${esc(it.name)}</h3>${it.cap ? `<div class="pc">${esc(it.cap)}</div>` : ''}<div class="nt">${esc(it.note)}</div>
       <div class="ol">${Object.entries(it.odds).map(([k, v]) => `<div><span>${D.boxNames[k]}</span>${esc(v)}</div>`).join('')}</div></div></div>`).join('')}</div>${creditLine(g.credit)}`));
 
+  const SP = D.shortPrints;
+  s.push(() => `${top}<div><div class="kicker">${esc(SP.kicker)}</div><h1 class="md">${esc(SP.title)}</h1></div>
+    <div class="blurb">${esc(SP.blurb)}</div>
+    <div class="media">${photoSet(SP.photos)}</div>
+    <div class="chips">${SP.chips.map((p) => `<span class="chip">${esc(p)}</span>`).join('')}</div>
+    <div class="credit" style="font-style:normal;margin-top:0">${esc(SP.note)}</div>
+    ${oddsGrid(SP.odds)}${creditLine(SP.credit)}`);
+
   const B = D.bigHits;
   s.push(() => `${top}<div><div class="kicker">${esc(B.kicker)}</div><h1 class="md">${esc(B.title)}</h1></div>
     <div class="trio">${B.items.map((it) => `<div class="ti big2"><div class="pm">${photoSet([{ file: it.file, cap: '', badge: it.badge }])}</div><div>

@@ -169,6 +169,21 @@ const retailInsert = {
   odds: { mega: '1 in 10 boxes', value: '1 in 20 boxes' },
 };
 
+// Base short prints (SSP variations). Same odds for both sets.
+const shortPrints = {
+  title: 'Short prints',
+  kicker: 'Hidden in the base set · 10 cards each',
+  credit: 'Card images: @swishbreaks on Instagram',
+  blurb: 'Look like base, but with a different photo. Check the code on the back: ASG ends in 338, Rookie ends in 340.',
+  photos: [
+    { file: 'ssp-asg-harper', cap: 'All-Star Game SSP · Bryce Harper' },
+    { file: 'ssp-rookie-mcgonigle', cap: 'Rookie SSP · Kevin McGonigle' },
+  ],
+  chips: ['All-Star Game SSP: Harper · Soto · Trout · Murakami', 'Rookie SSP: Murakami · Bazzana · McGonigle'],
+  note: 'Odds below are for any one card in each 10-card set.',
+  odds: { hobby: '1 per 22 cases', jumbo: '1 per 53 cases', fdi: '1 in 315 boxes', delight: '1 in 233 boxes', mega: '1 per 98 cases', value: '1 per 182 cases' },
+};
+
 // The biggest autograph hits.
 const bigHits = {
   title: 'The biggest hits',
@@ -182,4 +197,4 @@ const bigHits = {
   ],
 };
 
-module.exports = { retailInsert, bigHits, pulls, set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };
+module.exports = { shortPrints, retailInsert, bigHits, pulls, set, boxNames, boxOrder, boxes, rainbow, exclusives, caseHits, groups };

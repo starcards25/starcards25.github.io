@@ -4,7 +4,7 @@
 - `out/carousel/`: 1080x1350 PNGs for an Instagram or Facebook carousel
 - `out/story/` and `out/chrome-update-reel.mp4`: 1080x1920 versions and a ~50 second video for TikTok and Reels
 
-Slides (17): cover · what's in each box · base parallel rainbow · box-exclusive parallels · our retail insert pulls · our retail parallel and auto pulls · Chromatic Cornerstones (retail-only insert) · 6 case hits, one slide each · hobby-side case hits · retail-only case hits · biggest hits (Debut Patch autos, dual autos) · our chase / call to action.
+Slides (18): cover · what's in each box · base parallel rainbow · box-exclusive parallels · our retail insert pulls · our retail parallel and auto pulls · Chromatic Cornerstones (retail-only insert) · 6 case hits, one slide each · hobby-side case hits · retail-only case hits · base short prints (All-Star Game and Rookie SSPs) · biggest hits (Debut Patch autos, dual autos) · our chase / call to action.
 
 Photos of our own pulls come from `images/pulls/` on the website.
 
@@ -19,6 +19,7 @@ Cards without a photo show a labeled dashed box. All 12 case hits now have photo
 |---|---|
 | Alter Ego (two photos) | `alter-ego-harper`, `alter-ego-anthony` |
 | Chromatic Cornerstones | `cc-misiorowski`, `cc-mcgonigle`, `cc-wetherholt` |
+| Short prints | `ssp-asg-harper`, `ssp-rookie-mcgonigle` |
 | Biggest hits | `debut-patch-murakami`, `dual-auto-alonso-ripken` |
 | Topps Chrome Expose | `topps-chrome-expose` |
 | Helix | `helix` |
