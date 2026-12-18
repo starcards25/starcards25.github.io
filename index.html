@@ -261,6 +261,28 @@
   .legal{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:.8rem;color:#aeb8d0}
   .legal a{color:#fff}
 
+  /* Recent pulls */
+  #pulls{background:var(--navy);color:#fff}
+  #pulls h2{color:#fff}
+  #pulls .lead{color:#cfd6e8}
+  #pulls h3{color:#fff;margin:34px 0 4px;font-size:1.25rem}
+  #pulls h3:first-of-type{margin-top:0}
+  #pulls .sub{color:#aeb8d0;margin:0 0 16px;font-size:.95rem}
+  .pulls{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));grid-auto-flow:dense;gap:16px;margin:0;padding:0;list-style:none}
+  .pull{margin:0;background:var(--navy-2);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column}
+  .pull img{width:100%;aspect-ratio:5/7;object-fit:contain;display:block;border-radius:8px}
+  .pulls>li{display:flex}
+  .pulls>li.wide{grid-column:span 2}
+  .pull{flex:1}
+  .pull.wide img{aspect-ratio:7/5}
+  .pull figcaption{margin-top:10px;font-size:.88rem;line-height:1.35;color:#cfd6e8}
+  .pull figcaption strong{display:block;color:#fff;font-size:.98rem}
+  .badges{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+  .badge{font-size:.72rem;font-weight:800;letter-spacing:.03em;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
+  .badge.hot{background:var(--red)}
+  .badge.pc{background:#ffbf47;color:var(--navy)}
+  @media (max-width:600px){.pulls{grid-template-columns:repeat(2,1fr);gap:10px}.pull{padding:8px}}
+
   .faq{display:grid;gap:10px;max-width:800px}
   .faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px}
   .faq summary{font-weight:700;color:var(--navy);cursor:pointer}
@@ -289,6 +311,7 @@
     </a>
     <nav>
       <a href="#cards">Our Cards</a>
+      <a href="#pulls">Recent Pulls</a>
       <a href="#shows">Shows</a>
       <a href="#pricing">Pricing</a>
       <a href="#about">Our Story</a>
@@ -327,6 +350,39 @@
       <div class="tile"><div class="ico" aria-hidden="true">⚡</div><h3>Pokémon</h3><p>Singles and hits for collectors and players alike.</p></div>
     </div>
     <p class="lead" style="margin-top:24px">Also on the table: Star Wars Topps Chrome, Disney Topps Chrome, Star Wars: Unlimited singles, and supplies like penny sleeves and toploaders.</p>
+  </div>
+</section>
+
+<section id="pulls">
+  <div class="wrap">
+    <h2>Recent pulls</h2>
+    <p class="lead">Fresh hits from our latest rips. Follow us on <a href="https://tiktok.com/@starcards_25" target="_blank" rel="noopener" style="color:#fff">TikTok</a> and <a href="https://instagram.com/starcards_25" target="_blank" rel="noopener" style="color:#fff">Instagram</a> to catch them as they happen.</p>
+
+    <h3>Basketball</h3>
+    <p class="sub">Another LeBron alternate image: that's our second one!</p>
+    <ul class="pulls">
+      <li><figure class="pull"><img src="images/pulls/lebron-prizm-orange-ice.webp" alt="LeBron James Prizm Orange Ice alternate image card: back view in a gold Lakers number 23 jersey, arms raised to the crowd" loading="lazy"><figcaption><strong>LeBron James</strong>Prizm · Orange Ice, alternate image<span class="badges"><span class="badge hot">Alt image</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/lebron-prizm-champions.webp" alt="LeBron James Prizm alternate image card: wearing a Lakers champions shirt and hat beside the championship trophy" loading="lazy"><figcaption><strong>LeBron James</strong>Prizm · Champions alternate image<span class="badges"><span class="badge hot">Alt image</span></span></figcaption></figure></li>
+    </ul>
+
+    <h3>Baseball: 2026 Topps Chrome Update</h3>
+    <p class="sub">Two rookie autos, a gold rookie parallel and a stack of inserts. The Howard / Schwarber card is staying in our personal collection.</p>
+    <ul class="pulls">
+      <li><figure class="pull"><img src="images/pulls/cole-wilcox-aqua-auto.webp" alt="Cole Wilcox Rays rookie autograph, aqua refractor numbered 078 of 199" loading="lazy"><figcaption><strong>Cole Wilcox</strong>Aqua refractor autograph, 078/199<span class="badges"><span class="badge">RC</span><span class="badge hot">Auto</span><span class="badge">/199</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/ryan-weiss-blue-auto.webp" alt="Ryan Weiss Astros rookie autograph, blue refractor numbered 082 of 150" loading="lazy"><figcaption><strong>Ryan Weiss</strong>Blue refractor autograph, 082/150<span class="badges"><span class="badge">RC</span><span class="badge hot">Auto</span><span class="badge">/150</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/ryan-ward-gold-rc.webp" alt="Ryan Ward Dodgers rookie card, gold checkered refractor parallel" loading="lazy"><figcaption><strong>Ryan Ward</strong>Gold parallel<span class="badges"><span class="badge">RC</span><span class="badge hot">Parallel</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/konnor-griffin-wrecking-crew.webp" alt="Konnor Griffin Pirates rookie Wrecking Crew insert card" loading="lazy"><figcaption><strong>Konnor Griffin</strong>Wrecking Crew insert<span class="badges"><span class="badge">RC</span><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li class="wide"><figure class="pull wide"><img src="images/pulls/sal-stewart-rookie-debut.webp" alt="Sal Stewart Reds rookie debut card, sliding into a base in a red Reds jersey" loading="lazy"><figcaption><strong>Sal Stewart</strong>Rookie Debut, 9/1/2025<span class="badges"><span class="badge">RC</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/sal-stewart-all-star.webp" alt="Sal Stewart Reds rookie card with the 2026 All-Star Game Philadelphia logo" loading="lazy"><figcaption><strong>Sal Stewart</strong>All-Star Game<span class="badges"><span class="badge">RC</span><span class="badge">All-Star</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/sal-stewart-diamond.webp" alt="Sal Stewart Reds rookie Diamond Impact insert card" loading="lazy"><figcaption><strong>Sal Stewart</strong>Diamond Impact insert<span class="badges"><span class="badge">RC</span><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/aaron-judge-autumn.webp" alt="Aaron Judge Yankees Autumn Ascension insert with orange autumn leaves" loading="lazy"><figcaption><strong>Aaron Judge</strong>Autumn Ascension insert<span class="badges"><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/aaron-judge-diamond.webp" alt="Aaron Judge Yankees Diamond Impact insert card" loading="lazy"><figcaption><strong>Aaron Judge</strong>Diamond Impact insert<span class="badges"><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/mike-trout-diamond.webp" alt="Mike Trout Angels Diamond Impact insert card" loading="lazy"><figcaption><strong>Mike Trout</strong>Diamond Impact insert<span class="badges"><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/pete-crow-armstrong-autumn.webp" alt="Pete Crow-Armstrong Cubs Autumn Ascension insert with orange autumn leaves" loading="lazy"><figcaption><strong>Pete Crow-Armstrong</strong>Autumn Ascension insert<span class="badges"><span class="badge">Insert</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/pete-crow-armstrong-all-star.webp" alt="Pete Crow-Armstrong Cubs card with the 2026 All-Star Game Philadelphia logo" loading="lazy"><figcaption><strong>Pete Crow-Armstrong</strong>All-Star Game<span class="badges"><span class="badge">All-Star</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/yordan-alvarez-all-star.webp" alt="Yordan Alvarez Astros card with the 2026 All-Star Game Philadelphia logo" loading="lazy"><figcaption><strong>Yordan Alvarez</strong>All-Star Game<span class="badges"><span class="badge">All-Star</span></span></figcaption></figure></li>
+      <li><figure class="pull"><img src="images/pulls/howard-schwarber-past-present.webp" alt="Ryan Howard and Kyle Schwarber Phillies Past to Present insert card" loading="lazy"><figcaption><strong>Ryan Howard &amp; Kyle Schwarber</strong>Past to Present insert<span class="badges"><span class="badge pc">Personal collection</span></span></figcaption></figure></li>
+    </ul>
   </div>
 </section>
 
