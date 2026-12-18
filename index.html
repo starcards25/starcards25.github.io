@@ -104,6 +104,17 @@
   .link.soon{opacity:.6;pointer-events:none}
   .soon-tag{display:inline-block;font-size:.75rem;font-weight:700;background:var(--off);color:var(--muted);padding:2px 8px;border-radius:999px;margin-left:6px}
 
+  /* Accessibility */
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;color:var(--navy);font-weight:700;padding:10px 16px;border-radius:8px;z-index:100}
+  .skip:focus{top:12px}
+  a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #ffbf47;outline-offset:3px;border-radius:4px}
+  .vid{position:relative}
+  .vid-btn{position:absolute;right:10px;bottom:10px;background:rgba(13,27,61,.85);color:#fff;border:0;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:.85rem;cursor:pointer}
+  .vid-btn:hover{background:var(--navy)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.link{transition:none}.link:hover{transform:none}}
+  .legal{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:.8rem;color:#aeb8d0}
+  .legal a{color:#fff}
+
   .faq{display:grid;gap:10px;max-width:800px}
   .faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px}
   .faq summary{font-weight:700;color:var(--navy);cursor:pointer}
@@ -121,6 +132,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <div class="announce" id="announce">Find us at our next show — <a href="#shows">see the schedule</a></div>
 
@@ -141,7 +153,7 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
 <section class="hero">
   <div class="wrap">
@@ -163,10 +175,10 @@
     <h2>What we carry</h2>
     <p class="lead">Each partner runs their own line, so you're always talking to someone who knows the cards.</p>
     <div class="tiles">
-      <div class="tile"><div class="ico">🏈</div><h3>Football</h3><p>Rookies, stars and Hall of Famers, with plenty of hometown favorites.</p></div>
-      <div class="tile"><div class="ico">⚾</div><h3>Baseball</h3><p>Sorted by team so you can find your guys fast, plus stars, rookies and legends.</p></div>
-      <div class="tile"><div class="ico">🏀</div><h3>Basketball</h3><p>Our fastest-growing line, from Prizm to this season's rookies.</p></div>
-      <div class="tile"><div class="ico">⚡</div><h3>Pokémon</h3><p>Singles and hits for collectors and players alike.</p></div>
+      <div class="tile"><div class="ico" aria-hidden="true">🏈</div><h3>Football</h3><p>Rookies, stars and Hall of Famers, with plenty of hometown favorites.</p></div>
+      <div class="tile"><div class="ico" aria-hidden="true">⚾</div><h3>Baseball</h3><p>Sorted by team so you can find your guys fast, plus stars, rookies and legends.</p></div>
+      <div class="tile"><div class="ico" aria-hidden="true">🏀</div><h3>Basketball</h3><p>Our fastest-growing line, from Prizm to this season's rookies.</p></div>
+      <div class="tile"><div class="ico" aria-hidden="true">⚡</div><h3>Pokémon</h3><p>Singles and hits for collectors and players alike.</p></div>
     </div>
     <p class="lead" style="margin-top:24px">Also on the table: Star Wars Topps Chrome, Disney Topps Chrome, Star Wars: Unlimited singles, and supplies like penny sleeves and toploaders.</p>
   </div>
@@ -180,7 +192,7 @@
       <!-- Each show: data-date is the show day (YYYY-MM-DD). Add or remove rows here. -->
       <div class="show" data-date="2026-12-13"><div class="date"><div class="m">Dec</div><div class="d">11–13</div><div class="w">Fri–Sun</div></div><div><h3>The Philly Show</h3><p>Greater Philadelphia Expo Center, Oaks, PA</p></div><span class="tag"></span></div>
       <div class="show" data-date="2027-01-09"><div class="date"><div class="m">Jan</div><div class="d">9</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
-      <div class="show" data-date="2027-03-13"><div class="date"><div class="m">Mar</div><div class="d">13</div><div class="w">Sat</div></div><div><h3>Ches-Mont Pokémon &amp; TCG Show</h3><p>Norco Fire Co., Pottstown · Free admission</p></div><span class="tag"></span></div>
+      <div class="show" data-date="2027-03-13"><div class="date"><div class="m">Mar</div><div class="d">13</div><div class="w">Sat</div></div><div><h3>Ches-Mont Pokémon &amp; TCG Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
       <div class="show" data-date="2027-04-11"><div class="date"><div class="m">Apr</div><div class="d">11</div><div class="w">Sun</div></div><div><h3>Pennsylvania State Card Show</h3><p>Redner's Event Center at the Reading Fightin Phils ballpark, Reading</p></div><span class="tag"></span></div>
       <div class="show" data-date="2027-05-08"><div class="date"><div class="m">May</div><div class="d">8</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
       <div class="show" data-date="2027-06-05"><div class="date"><div class="m">Jun</div><div class="d">5</div><div class="w">Sat</div></div><div><h3>Ches-Mont Card &amp; Collectibles Show</h3><p>Norco Fire Co., Pottstown</p></div><span class="tag"></span></div>
@@ -190,7 +202,10 @@
     </div>
     <p class="lead" style="margin:18px 0 0">We set up at <strong>the Philly Show</strong> in Oaks every time it comes around. 2027 dates will be added as soon as they're announced.</p>
     <div class="gallery">
-      <video src="images/table-walk.mp4" poster="images/table-walk-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Short silent video of the S.T.A.R. tables: lit showcase, team-sorted boxes, price key and binders"></video>
+      <div class="vid">
+        <video id="tableVid" src="images/table-walk.mp4" poster="images/table-walk-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Short silent video of the S.T.A.R. tables: lit showcase, team-sorted boxes, price key and binders"></video>
+        <button type="button" class="vid-btn" id="vidBtn" aria-pressed="false">Pause video</button>
+      </div>
       <img src="images/table-angle.jpg" alt="The S.T.A.R. table: lit showcase, team-sorted baseball box, toploader rack and payment QR sign on a black tablecloth with a green runner" loading="lazy">
       <img src="images/table-front.jpg" alt="Front view of the S.T.A.R. table with the green S.T.A.R. Cards runner and mini helmets on the back shelf" loading="lazy">
     </div>
@@ -255,6 +270,7 @@
       <details open><summary>Do you ship?</summary><p>Yes. Every card ships protected, and valuable orders go out in bubble mailers with tracking.</p></details>
       <details><summary>Do you take want lists?</summary><p>Absolutely. Email us the players, teams or sets you're chasing, and we'll keep an eye out at shows and in our own boxes.</p></details>
       <details><summary>Do you trade?</summary><p>Always. Bring your trade binder to the table, and let's make a deal.</p></details>
+      <details><summary>Can I return a card I bought at a show?</summary><p>All sales at shows are final, so take your time and look cards over before you buy. Orders from our eBay and TCGplayer stores follow those sites' return policies.</p></details>
       <details><summary>What do you take for payment?</summary><p>At shows we take cash, Venmo and PayPal.</p></details>
       <details><summary>Do you have a store I can visit?</summary><p>Not yet. For now you'll find us at card shows and online. A shop of our own is the dream!</p></details>
     </div>
@@ -276,8 +292,9 @@
 <footer>
   <div class="wrap foot">
     <div><strong style="color:#fff">S.T.A.R. Cards &amp; More, LLC</strong><br>Pottstown, PA area · Est. 2025</div>
-    <div>© <span id="yr">2026</span> S.T.A.R. Cards &amp; More, LLC</div>
+    <div>© <span id="yr">2026</span> S.T.A.R. Cards &amp; More, LLC<br><a href="privacy.html">Privacy</a></div>
   </div>
+  <div class="wrap legal">S.T.A.R. Cards &amp; More, LLC is an independent seller and is not affiliated with or endorsed by The Pokémon Company, Lucasfilm, Disney, Topps, Panini, the NFL, MLB, the NBA or their teams. All trademarks belong to their owners.</div>
 </footer>
 
 <script>
@@ -298,6 +315,17 @@
       document.getElementById('announce').innerHTML = 'Next show: <strong>' + name + '</strong>, ' + when + ' — <a href="#shows">see all dates</a>';
     }
     document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Pause/play control for the looping table video; stay still if the visitor prefers reduced motion.
+    var v = document.getElementById('tableVid'), b = document.getElementById('vidBtn');
+    if (v && b) {
+      function setState(paused){ b.textContent = paused ? 'Play video' : 'Pause video'; b.setAttribute('aria-pressed', paused ? 'true' : 'false'); }
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); setState(true); }
+      v.addEventListener('play', function(){ setState(false); });
+      v.addEventListener('pause', function(){ setState(true); });
+      setState(v.paused);
+      b.addEventListener('click', function(){ if (v.paused) { v.play(); } else { v.pause(); } });
+    }
   })();
 </script>
 </body>
