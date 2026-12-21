@@ -110,6 +110,9 @@ h1.md{font-size:68px}
 .center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .center img.logo{width:78%}
 .big{font-size:40px;font-weight:800;color:#d7e2f7;line-height:1.3}
+.carousel .pause-tag,.carousel .swipe-s,.story .swipe-c{display:none}
+.pause-tag{color:#ffcf5a;font-size:24px;font-weight:800;letter-spacing:.04em;border:2px solid #ffcf5a;border-radius:999px;padding:4px 16px;margin-top:-6px}
+.pz{display:inline-block;width:.62em;height:.8em;margin-right:.45em;vertical-align:-.05em;border-left:.2em solid currentColor;border-right:.2em solid currentColor;box-sizing:border-box}
 .swipe{font-size:30px;font-weight:900;letter-spacing:.2em;color:#ff4d63}
 .story .rows{flex:1;justify-content:space-evenly;gap:0}.story .row{padding:14px 14px}.story .row .n,.story .row .r{font-size:32px}.story .row .q{font-size:27px}
 .story .tile p{font-size:26px}.story .tile h3{font-size:34px}
@@ -122,7 +125,7 @@ function shell(inner, i, n, sizeName) {
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{--w:${w}px;--h:${h}px}${css}</style></head>
 <body class="${sizeName}"><div class="frame"></div><div class="slide">${inner}
 <div class="disclaimer">Odds are estimates from published checklists, not guarantees. Verify with Topps.</div>
-<div class="foot"><span>starcardspa.com</span><span>${i} / ${n}</span></div></div></body></html>`;
+<div class="foot"><span>starcardspa.com</span>${i > 1 && i < n ? '<span class="pause-tag"><i class="pz"></i>Pause anytime</span>' : ''}<span>${i} / ${n}</span></div></div></body></html>`;
 }
 
 const top = `<div class="top"><img src="file://${ROOT}/star-logo-wide.webp"><span class="tag">2026 Chrome Update</span></div>`;
@@ -140,7 +143,7 @@ function slides() {
     <div class="kicker">New release · ${esc(D.set.release)}</div>
     <h1>${esc(D.set.name)} ${esc(D.set.sport)}</h1>
     <div class="big">Case hits, parallels &amp; odds:<br>what to chase and where to find it</div>
-    <div class="swipe">SWIPE →</div>
+    <div class="swipe swipe-c">SWIPE →</div><div class="swipe swipe-s"><i class="pz"></i>PAUSE TO READ THE ODDS</div>
     <div class="note">All odds are estimates, not guarantees.<br>Always verify with Topps before you buy.</div></div>`);
 
   s.push(() => `${top}<div class="kicker">Know your boxes</div><h1 class="md">What's in each box</h1>
