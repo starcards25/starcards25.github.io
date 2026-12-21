@@ -9,35 +9,40 @@ Weekly report: what is going viral on YouTube in the sports card and Pokémon ca
 STAR Cards & More (@starcards_25, a small channel run by a Southeastern PA card-show dealer)
 should make from it.
 
-Budget: about 50 vidIQ credits per run (10 calls at 5 credits). Do not exceed 60 credits without
-asking. When the user starts the run by hand, saying the skill's name counts as approval for this
+Budget: about 25 vidIQ credits per run (5 calls at 5 credits). Do not exceed 30 credits without
+asking. The owner is on the free plan (150 credits a month), so keep runs lean. When the user starts the run by hand, saying the skill's name counts as approval for this
 budget. A scheduled run is already approved for it.
 
 ## 0. Setup
 
 1. Load the vidIQ tools with ToolSearch (`vidiq_user_channels`, `vidiq_trending_videos`,
    `vidiq_outliers`, `vidiq_video_stats`). If vidIQ is not connected, stop and say so.
-2. Call `vidiq_user_channels` (free). Expect channel "STAR Cards & More". If no channel is listed,
+2. Call `vidiq_daily_credits_claim` (free) to add today's daily credits before spending any.
+   If it says today's credits were already claimed, carry on.
+3. Call `vidiq_user_channels` (free). Expect channel "STAR Cards & More". If no channel is listed,
    say the YouTube connection needs to be redone with `vidiq_connect_youtube_channel`.
    Do not stop the run: the discovery tools below work without a channel.
-3. Work out the window: today and the date 7 days ago (YYYY-MM-DD).
+4. Work out the window: today and the date 7 days ago (YYYY-MM-DD).
 
-## 1. Discovery (6 calls, 30 credits)
+## 1. Discovery (3 calls, 15 credits)
 
-Run all six together:
+Run all three together:
 
-- `vidiq_trending_videos` ×4: `titleQuery` "sports cards" and "pokemon cards", each with
-  `videoFormat` "long" and "short"; `sortBy: recentVph`, `videoTitleLanguage: en`,
+- `vidiq_trending_videos` ×2 (Shorts): `titleQuery` "sports cards" and "pokemon cards";
+  `videoFormat: short`, `sortBy: recentVph`, `videoTitleLanguage: en`,
   `videoPublishedAfter` = 7 days ago, `limit: 15`.
-- `vidiq_outliers` ×2: `keyword` "sports cards card show dealer" and "pokemon cards";
-  `publishedWithin: thisWeek`, `language: en`, `contentType: long`, `limit: 20`.
+- `vidiq_outliers` ×1 (long-form breakouts): `keyword` "sports cards pokemon card show vendor";
+  `publishedWithin: thisWeek`, `language: en`, `contentType: long`, `limit: 25`.
+
+Long-form trending searches were dropped to save credits: in testing they returned few videos,
+and some were off-topic. The outliers search covers long-form.
 
 Drop results that are off-niche. The title search gives false matches, such as FIFA/EA FC game
 cards, horror stories, VTuber clips and Minecraft. Keep physical trading cards only.
 
-## 2. Momentum check (4 calls, 20 credits)
+## 2. Momentum check (2 calls, 10 credits)
 
-Pick the 4 finalists that best fit a card-show dealer. Prefer, in this order: small channels
+Pick the 2 finalists that best fit a card-show dealer. Prefer, in this order: small channels
 with big numbers, vendor POV or card-show videos, and formats seen on 3 or more channels.
 For each one, call `vidiq_video_stats` with `granularity: hourly`, `from` = 3 days ago at
 00:00Z and `to` = now.
@@ -65,7 +70,8 @@ Recurring themes worth checking each week:
 
 Write in plain English for a small business owner. Keep it short.
 
-1. One line: credits used (add up `_credits.used`), and the date and time the data runs to.
+1. One line: credits used (add up `_credits.used`), credits left (call `vidiq_balance`, free),
+   and the date and time the data runs to.
 2. **What's going viral**: 4–6 items. For each: title, channel and subscriber count, views,
    momentum, and why it matters to a dealer.
 3. **Ideas for STAR Cards & More**: 3–4 original ideas. Lead with Shorts while the channel is
