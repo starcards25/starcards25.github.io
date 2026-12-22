@@ -1,0 +1,51 @@
+# STAR Cards & More: notes for every Claude session
+
+Read this first. It records decisions already made so nobody has to repeat them.
+Update it whenever something new is decided or a new asset is created, and
+say in the chat that you updated it.
+
+## The business
+- STAR Cards & More (S.T.A.R. Cards & More, LLC). Use "STAR Cards & More" (no periods) as the name.
+- Sports cards, Pokémon and Star Wars: Unlimited dealer at card shows across Southeastern PA
+  (Montgomery, Chester and Berks counties).
+- Website: starcardspa.com (this repo, GitHub Pages; folders starting with `_` and `.` are not published).
+- Links hub used in posts: https://linktr.ee/STARCards25
+- Socials: Instagram and TikTok @starcards_25, Facebook facebook.com/starcards25, YouTube channel connected in Metricool.
+
+## Where things live
+- Social post generators: `_social/<set-name>/` (data.js holds all text and odds, build.js renders
+  carousel 1080x1350, story 1080x1920 and the video; README.md holds captions).
+  First one: `_social/2026-topps-chrome-update/`.
+- Google Drive "STAR Social Graphics" folder: finished videos and previews, plus the folders
+  "1 - Ready to Post", "2 - Raw Photos & Videos", "3 - Posted (Archive)" and "Video Queue".
+- Desktop computer folder "STAR Claude" (Windows): made by earlier chats. Cloud sessions cannot open
+  it yet (the Claude app on that computer needs updating or cloud access turned on).
+- Scheduling: Metricool brand "STAR Cards & More, LLC" (time zone America/New_York), connected to
+  Facebook, Instagram, TikTok and YouTube.
+
+## Music (open item)
+- Earlier videos ("This is STAR", "Funny Moments Reel", "Recent Pulls Dec 2026 - with music") have
+  background music, very likely "Blue Skies" (Silent Partner) from the YouTube Audio Library.
+- No standalone audio file has been found in Drive. When the owner provides the .mp3, save its
+  location AND its license line (attribution or not) here.
+- Metricool posts files exactly as uploaded: music must be built into the video to schedule it there.
+
+## Rules for social content (decided by the owner)
+- Never show prices (no box prices, MSRP or eBay prices). Never link eBay.
+- Every odds slide and caption carries: odds are estimates from published checklists, not
+  guarantees; verify with Topps.
+- Credit every outside image on the slide and in the caption (e.g. "@Topps on X",
+  "@swishbreaks on Instagram", eBay seller photos shared by Topps).
+- Use other sites (Cardsmiths, Checklist Insider) as references only; do not mimic their pages.
+  Beckett blocks automated access.
+- This repo is PUBLIC: never commit third-party images (Topps, Swish, eBay). Keep them in
+  `photos/` (gitignored) and tell the owner to keep the originals.
+- For base-set cards, the code on the back identifies variations (e.g. 2026 Chrome Update:
+  All-Star Game SSP CMP157338, Rookie SSP CMP157340, Image Variation CMP157300).
+- Show the owner everything before it is scheduled or posted. Nothing goes out without a yes.
+
+## Preferences learned
+- Carousel is the main post on Instagram and Facebook; the video is the teaser for TikTok,
+  Reels and YouTube Shorts. Video: 59.9 s, cover and ending 1.5 s, "Pause anytime" prompts.
+- Owner's chase cards (2026 Chrome Update): Bryce Harper "Bam Bam" Alter Ego and any 1/1 MLB
+  Debut Patch Auto. Phillies angle plays well with the local audience.
