@@ -1,6 +1,8 @@
 # STAR Cards & More: notes for every Claude session
 
 Read this first. It records decisions already made so nobody has to repeat them.
+This repo is PUBLIC on github.com (not shown on the website, but anyone can browse it):
+never put private details here (emails, account IDs, addresses, phone numbers, prices paid).
 Update it whenever something new is decided or a new asset is created, and
 say in the chat that you updated it.
 
@@ -9,7 +11,8 @@ say in the chat that you updated it.
 - Sports cards, Pokémon and Star Wars: Unlimited dealer at card shows across Southeastern PA
   (Montgomery, Chester and Berks counties).
 - Website: starcardspa.com (this repo, GitHub Pages; folders starting with `_` and `.` are not published).
-- Links hub used in posts: https://linktr.ee/STARCards25
+- Captions link to starcardspa.com only. The owner does NOT want Linktree used for these posts,
+  and nothing from this work goes on the website or Linktree.
 - Socials: Instagram and TikTok @starcards_25, Facebook facebook.com/starcards25, YouTube channel connected in Metricool.
 
 ## Where things live
