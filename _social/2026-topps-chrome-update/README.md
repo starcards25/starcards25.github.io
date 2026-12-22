@@ -50,6 +50,8 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 >
 > Toughest pull in the set? Topps Chrome Expose: every copy is numbered /10 or less, about 1 per 62 Hobby cases. Retail fans get their own exclusives too: Celebracion, Paradox and Glass Canvas only come in Mega and Value boxes.
 >
+> 🏆 Congrats to Kevin McGonigle, 2026 AL Rookie of the Year with 28 of 30 first-place votes. Look for him in Chromatic Cornerstones and the Rookie SSPs.
+>
 > Our chase: Bryce Harper's "Bam Bam" Alter Ego and any 1/1 MLB Debut Patch Auto. What's yours? Drop it below 👇 and save this for your next rip.
 >
 > Come see us at card shows across Southeastern PA. See where to find us at starcardspa.com.
@@ -65,6 +67,8 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 > Every case hit in 2026 Topps Chrome Update, and which boxes you can pull them from 🔥 Pause on any slide for the odds.
 >
 > Hidden short prints: check the code on the back. All-Star Game SSPs end in 338, Rookie SSPs end in 340 👀
+>
+> 🏆 AL Rookie of the Year Kevin McGonigle is in Chromatic Cornerstones and the Rookie SSPs.
 >
 > Our chase is the Bryce Harper "Bam Bam" Alter Ego. What's yours? 👇
 >
@@ -86,6 +90,8 @@ All the text and odds live in `data.js`. Edit them there and rebuild.
 > ✍️ The biggest hits: MLB Debut Patch Autos (every one a 1/1) and Dual Autos
 >
 > The toughest pull is Topps Chrome Expose. Every copy is numbered /10 or less, about 1 per 62 Hobby cases. If you mostly buy retail, Celebracion, Paradox and Glass Canvas are only in Mega and Value boxes.
+>
+> 🏆 Congrats to Kevin McGonigle, 2026 AL Rookie of the Year with 28 of 30 first-place votes! You can find him in Chromatic Cornerstones and the Rookie SSPs.
 >
 > Our chase: Bryce Harper's "Bam Bam" Alter Ego (had to be a Phillie) and any 1/1 MLB Debut Patch Auto. What are you chasing? Let us know in the comments, and share this with whoever you rip packs with.
 >

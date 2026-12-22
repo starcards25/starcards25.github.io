@@ -164,7 +164,7 @@ const retailInsert = {
   kicker: 'Retail-only insert · 25 cards',
   blurb: 'Rookies and stars framed in rainbow chrome. Only in Mega and Value boxes.',
   credit: 'Card images: @Topps on X',
-  photos: [{ file: 'cc-misiorowski', cap: 'Jacob Misiorowski RC' }, { file: 'cc-mcgonigle', cap: 'Kevin McGonigle RC' }, { file: 'cc-wetherholt', cap: 'JJ Wetherholt RC' }],
+  photos: [{ file: 'cc-misiorowski', cap: 'Jacob Misiorowski RC' }, { file: 'cc-mcgonigle', cap: 'Kevin McGonigle RC', sub: 'AL Rookie of the Year' }, { file: 'cc-wetherholt', cap: 'JJ Wetherholt RC' }],
   parallels: ['Green /99', 'Purple /75', 'Gold /50', 'Orange /25', 'Black /10', 'Red /5', 'SuperFractor 1/1'],
   odds: { mega: '1 in 10 boxes', value: '1 in 20 boxes' },
 };
@@ -177,7 +177,7 @@ const shortPrints = {
   blurb: 'Look like base, but with a different photo. Check the code on the back: ASG ends in 338, Rookie ends in 340.',
   photos: [
     { file: 'ssp-asg-harper', cap: 'All-Star Game SSP · Bryce Harper' },
-    { file: 'ssp-rookie-mcgonigle', cap: 'Rookie SSP · Kevin McGonigle' },
+    { file: 'ssp-rookie-mcgonigle', cap: 'Rookie SSP · Kevin McGonigle', sub: 'AL Rookie of the Year' },
   ],
   chips: ['All-Star Game SSP: Harper · Soto · Trout · Murakami', 'Rookie SSP: Murakami · Bazzana · McGonigle'],
   note: 'Odds below are for any one card in each 10-card set.',

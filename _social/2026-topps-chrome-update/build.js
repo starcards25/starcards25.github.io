@@ -16,9 +16,10 @@ const SIZES = { carousel: [1080, 1350], story: [1080, 1920] };
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function photoSet(list) {
+  const hasSub = list.some((p) => p.sub);
   return list.map((p) => {
     const f = ['png', 'jpg', 'jpeg', 'webp'].map((e) => path.join(PHOTOS, `${p.file}.${e}`)).find((x) => fs.existsSync(x));
-    return `<figure class="pf"><img class="card-img" src="file://${f}"><figcaption>${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ''}${esc(p.cap)}</figcaption></figure>`;
+    return `<figure class="pf"><img class="card-img" src="file://${f}"><figcaption>${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ''}${esc(p.cap)}${hasSub ? `<span class="sub">${p.sub ? esc(p.sub) : '&nbsp;'}</span>` : ''}</figcaption></figure>`;
   }).join('');
 }
 
@@ -100,6 +101,7 @@ h1.md{font-size:68px}
 .pf img{flex:none;width:auto;height:auto;min-height:0;max-height:calc(100% - 40px);max-width:100%}
 .pf figcaption{font-size:22px;font-weight:700;color:#d7e2f7;text-align:center}
 .pf figcaption:empty{display:none}
+.pf figcaption .sub{display:block;color:#ffcf5a;font-size:.9em;font-weight:800;margin-top:2px}
 .story .sp{flex-direction:column;gap:16px}.story .sp .pf{height:auto;flex:1;min-height:0;width:100%}.story .sp .pf img{max-height:calc(100% - 40px)}
 .badge{display:inline-block;margin-right:10px;vertical-align:middle;background:#ff2a48;color:#fff;font-weight:900;font-size:20px;letter-spacing:.14em;padding:6px 14px;border-radius:999px;box-shadow:0 0 20px rgba(255,42,72,.7);white-space:nowrap}
 .big2{grid-template-columns:300px 1fr}.big2 .pm{width:300px}.big2 .odds{grid-template-columns:repeat(3,1fr);gap:8px}.big2 .cell{padding:8px 10px}.big2 .cell .o{font-size:20px}.big2 .cell .b{font-size:14px}.big2 h3{font-size:34px}
