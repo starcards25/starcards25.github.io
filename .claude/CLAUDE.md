@@ -23,11 +23,18 @@ say in the chat that you updated it.
 - Scheduling: Metricool brand "STAR Cards & More, LLC" (time zone America/New_York), connected to
   Facebook, Instagram, TikTok and YouTube.
 
-## Music (open item)
-- Earlier videos ("This is STAR", "Funny Moments Reel", "Recent Pulls Dec 2026 - with music") have
-  background music, very likely "Blue Skies" (Silent Partner) from the YouTube Audio Library.
-- No standalone audio file has been found in Drive. When the owner provides the .mp3, save its
-  location AND its license line (attribution or not) here.
+## Music
+- Track in use: "The Awakening" by Patrick Patrikios, YouTube Audio Library, **no attribution
+  required** (no credit line needed in captions). First used on the 2026 Chrome Update video.
+- File: `_social/music/the-awakening-patrick-patrikios.mp3` locally (gitignored; never commit audio
+  to this public repo). Owner keeps the original in Google Drive: STAR Social Graphics > Music.
+  If the file is missing in a new session, ask the owner to attach it from there.
+- `_social/music/README.md` lists every track with its source and license. Add new tracks there.
+- Owner picks tracks in YouTube Studio > Audio library, filtered to "No attribution required",
+  and favorites the ones they like.
+- Earlier videos ("This is STAR", "Funny Moments Reel", "Recent Pulls Dec 2026 - with music") used
+  music added in other chats, probably "Blue Skies" (Silent Partner).
+- Mix: first 59.9 s of the track, 3 dB quieter, 0.5 s fade in, 2.5 s fade out.
 - Metricool posts files exactly as uploaded: music must be built into the video to schedule it there.
 
 ## Rules for social content (decided by the owner)

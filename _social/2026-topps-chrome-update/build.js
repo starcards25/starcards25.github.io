@@ -255,7 +255,18 @@ function slides() {
       filter += `${last}[${i}:v]xfade=transition=slideleft:duration=${fade}:offset=${start.toFixed(4)}${out};`;
       last = out;
     }
-    args.push('-filter_complex', filter.replace(/;$/, ''), '-map', '[v]', '-t', String(TARGET), '-r', '30', '-pix_fmt', 'yuv420p',
+    // Background music (kept local, see _social/music/README.md): first TARGET seconds,
+    // 3 dB quieter, 0.5s fade in, 2.5s fade out.
+    const MUSIC = path.join(__dirname, '..', 'music', 'the-awakening-patrick-patrikios.mp3');
+    const audio = [];
+    if (fs.existsSync(MUSIC)) {
+      args.push('-i', MUSIC);
+      filter += `[${n}:a]atrim=0:${TARGET},asetpts=PTS-STARTPTS,volume=-3dB,afade=t=in:d=0.5,afade=t=out:st=${(TARGET - 2.5).toFixed(2)}:d=2.5[a];`;
+      audio.push('-map', '[a]', '-c:a', 'aac', '-b:a', '192k');
+    } else {
+      console.log('No music file found, video will be silent');
+    }
+    args.push('-filter_complex', filter.replace(/;$/, ''), '-map', '[v]', ...audio, '-t', String(TARGET), '-r', '30', '-pix_fmt', 'yuv420p',
       '-c:v', 'libx264', '-crf', '20', path.join(OUT, 'chrome-update-reel.mp4'));
     execFileSync('ffmpeg', args, { stdio: 'ignore' });
     console.log('Video: out/chrome-update-reel.mp4');

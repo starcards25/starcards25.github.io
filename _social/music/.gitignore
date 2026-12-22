@@ -1,0 +1,5 @@
+# Music files stay local: the YouTube Audio Library license covers using tracks
+# in videos, not sharing the raw audio files in a public repo.
+*
+!.gitignore
+!README.md
