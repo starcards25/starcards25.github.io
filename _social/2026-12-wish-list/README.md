@@ -1,5 +1,5 @@
 # Wish list post (Facebook and Instagram)
-Status: DRAFT, waiting for owner approval. Render with `node build.js`.
+Status: APPROVED and scheduled in Metricool for Tue Dec 29, 2026, 10:00 AM ET (Facebook, Instagram, TikTok; post id 487645183). Render with `node build.js`.
 Title changed from "What are you looking for?" because the owner felt it could read as passive aggressive.
 
 ## Caption

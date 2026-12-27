@@ -16,7 +16,7 @@ say in the chat that you updated it.
 - Social post generators: `_social/<set-name>/` (data.js holds all text and odds, build.js renders
   carousel 1080x1350, story 1080x1920 and the video; README.md holds captions).
   First one: `_social/2026-topps-chrome-update/`.
-  Wish list post (draft, single image): `_social/2026-12-wish-list/`.
+  Wish list post (scheduled Dec 29, 2026, single image): `_social/2026-12-wish-list/`.
 - Google Drive "STAR Social Graphics" folder: finished videos and previews, plus the folders
   "1 - Ready to Post", "2 - Raw Photos & Videos", "3 - Posted (Archive)" and "Video Queue".
 - Desktop computer folder "STAR Claude" (Windows): made by earlier chats. Cloud sessions cannot open
