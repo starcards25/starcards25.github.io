@@ -41,6 +41,13 @@ say in the chat that you updated it.
   location AND its license line (attribution or not) here.
 - Metricool posts files exactly as uploaded: music must be built into the video to schedule it there.
 
+## eBay store reset (decided Dec 2026)
+- Step 1: end EVERY active listing. Not confirmed done yet; ask the owner.
+- Step 2 (a later day): start fresh with new listings, only for cards confirmed in hand.
+- Do not relist from old listings without checking the card is still here.
+- Cloud sessions have no eBay connection; the owner ends listings in Seller Hub.
+- The "no prices, no eBay links" rule below is for social posts, not for eBay listings.
+
 ## Rules for social content (decided by the owner)
 - Never show prices (no box prices, MSRP or eBay prices). Never link eBay.
 - Every odds slide and caption carries: odds are estimates from published checklists, not
