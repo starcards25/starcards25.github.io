@@ -16,6 +16,7 @@ say in the chat that you updated it.
 - Social post generators: `_social/<set-name>/` (data.js holds all text and odds, build.js renders
   carousel 1080x1350, story 1080x1920 and the video; README.md holds captions).
   First one: `_social/2026-topps-chrome-update/`.
+  Wish list post (scheduled Dec 29, 2026, single image): `_social/2026-12-wish-list/`.
 - Google Drive "STAR Social Graphics" folder: finished videos and previews, plus the folders
   "1 - Ready to Post", "2 - Raw Photos & Videos", "3 - Posted (Archive)" and "Video Queue".
 - Desktop computer folder "STAR Claude" (Windows): made by earlier chats. Cloud sessions cannot open
@@ -41,6 +42,16 @@ say in the chat that you updated it.
   location AND its license line (attribution or not) here.
 - Metricool posts files exactly as uploaded: music must be built into the video to schedule it there.
 
+## eBay store reset (decided Dec 2026)
+- Step 1: end EVERY active listing. DONE: owner confirmed all ended (Dec 26, 2026).
+- Step 2 (a later day): start fresh with new listings, only for cards confirmed in hand.
+- Do not relist from old listings without checking the card is still here.
+- Cloud sessions have no eBay connection; the owner makes all changes in eBay (username starcards25).
+- eBay About text: keep under 500 characters (app limit), one paragraph. New version drafted Dec 26, 2026.
+- Do not mass-message past buyers through regular eBay messages (spam policy). Use the eBay Store
+  newsletter only; the owner does not see that option (likely no Store plan), so use social posts.
+- The "no prices, no eBay links" rule below is for social posts, not for eBay listings.
+
 ## Rules for social content (decided by the owner)
 - Never show prices (no box prices, MSRP or eBay prices). Never link eBay.
 - Every odds slide and caption carries: odds are estimates from published checklists, not
@@ -56,6 +67,7 @@ say in the chat that you updated it.
 - Show the owner everything before it is scheduled or posted. Nothing goes out without a yes.
 
 ## Preferences learned
+- Keep headlines warm and inviting. "What are you looking for?" was rejected as possibly passive aggressive.
 - Carousel is the main post on Instagram and Facebook; the video is the teaser for TikTok,
   Reels and YouTube Shorts. Video: 59.9 s, cover and ending 1.5 s, "Pause anytime" prompts.
 - Owner's chase cards (2026 Chrome Update): Bryce Harper "Bam Bam" Alter Ego and any 1/1 MLB
