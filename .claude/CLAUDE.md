@@ -23,6 +23,17 @@ say in the chat that you updated it.
 - Scheduling: Metricool brand "STAR Cards & More, LLC" (time zone America/New_York), connected to
   Facebook, Instagram, TikTok and YouTube.
 
+## Logos (final set from Fiverr, December 2026)
+- Drive folder "STAR Cards Logos - Final (Dec 2026)" holds every PNG version plus the overview PDF.
+- Owner's choice: wide and stacked, color, WITHOUT the pulses (the bright glow spots on the frame).
+  Use `STAR_Cards_Wide_Color_NavyPanel.png` and `STAR_Cards_Stacked_Color_NavyPanel.png`.
+  Do not use the files ending in `_Glow`, or the older AI-made logo.
+- Web copies: `images/star-logo-wide.webp` and `images/star-logo-stacked.webp` (empty margin trimmed,
+  2000 px wide). `_social/2026-topps-chrome-update/` has its own copies; new sets should copy these.
+- Profile picture, Facebook cover and YouTube banner made from these logos are in the same Drive folder
+  (names start with `STAR_Profile`, `STAR_Facebook`, `STAR_YouTube`). Background color #0F1B2D.
+- Metricool cannot change profile pictures or covers; the owner uploads those in each app.
+
 ## Music (open item)
 - Earlier videos ("This is STAR", "Funny Moments Reel", "Recent Pulls Dec 2026 - with music") have
   background music, very likely "Blue Skies" (Silent Partner) from the YouTube Audio Library.
