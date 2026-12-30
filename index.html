@@ -224,11 +224,6 @@
   .findtip{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px}
   .findtip strong{color:#fff}
 
-  /* Around the hobby: outside events, not STAR shows */
-  #hobby+#pricing{border-top:1px solid var(--line)}
-  #hobby .early{margin-top:6px;color:var(--ink)}
-  #hobby .more{display:inline-block;margin-top:6px;font-weight:700}
-
   /* Price key */
   .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
   .price{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
@@ -420,20 +415,6 @@
   </div>
 </section>
 
-<section id="hobby">
-  <div class="wrap">
-    <h2>Around the hobby</h2>
-    <p class="lead">Dates we're following. These aren't STAR shows, and we won't have a table at them.</p>
-    <div class="shows" id="hobbyList">
-      <!-- Outside events only. STAR's own shows go in showList above, or the top bar will be wrong.
-           data-date is the LAST day (YYYY-MM-DD); the row hides itself after that. data-until hides one line the same way. -->
-      <div class="show" data-date="2027-02-12"><div class="date"><div class="m">Feb</div><div class="d">12</div><div class="w">Fri</div></div><div><h3>Legacy of Skywalker release day</h3><p>The next Star Wars: Unlimited set. Jump to Lightspeed, Legends of the Force and Secrets of Power also rotate out of the Premier format.</p></div></div>
-      <div class="show" data-date="2027-05-23"><div class="date"><div class="m">May</div><div class="d">21–23</div><div class="w">Fri–Sun</div></div><div><h3>Star Wars: Unlimited Galactic Championship 2027</h3><p>Disneyland Hotel, Anaheim, CA. A ticket gets you in the door, but you still have to qualify for the main tournament.</p><p class="early" data-until="2027-01-15"><strong>Early bird:</strong> buy your ticket by January 15 for a limited promo card, while they last.</p><a class="more" href="https://galacticchampionship.starwarsunlimited.com/" target="_blank" rel="noopener">Official event site and tickets</a></div></div>
-    </div>
-    <p class="lead" style="margin:18px 0 0">Need cards before then? <a href="https://www.tcgplayer.com/sellers/STAR-Cards-&amp;-More/1eaf0586" target="_blank" rel="noopener">Shop our TCGplayer store</a>.</p>
-  </div>
-</section>
-
 <section id="pricing">
   <div class="wrap">
     <h2>How our pricing works</h2>
@@ -515,7 +496,7 @@
     <div><strong style="color:#fff">STAR Cards &amp; More, LLC</strong><br>Pottstown, PA area · Est. 2025</div>
     <div>© <span id="yr">2026</span> STAR Cards &amp; More, LLC<br><a href="privacy.html">Privacy</a></div>
   </div>
-  <div class="wrap legal">STAR Cards &amp; More, LLC is an independent seller and is not affiliated with or endorsed by The Pokémon Company, Fantasy Flight Games, Lucasfilm, Disney, Topps, Panini, the NFL, MLB, the NBA or their teams. All trademarks belong to their owners.</div>
+  <div class="wrap legal">STAR Cards &amp; More, LLC is an independent seller and is not affiliated with or endorsed by The Pokémon Company, Lucasfilm, Disney, Topps, Panini, the NFL, MLB, the NBA or their teams. All trademarks belong to their owners.</div>
 </footer>
 
 <script>
@@ -535,13 +516,6 @@
       var when = next.querySelector('.m').textContent + ' ' + next.querySelector('.d').textContent;
       document.getElementById('announce').innerHTML = 'Next show: <strong>' + name + '</strong>, ' + when + ' — <a href="#shows">see all dates</a>';
     }
-    // Outside events: hide past rows and expired lines, then the whole section once it's empty.
-    document.querySelectorAll('#hobby [data-date], #hobby [data-until]').forEach(function(r){
-      if (new Date((r.dataset.date || r.dataset.until) + 'T23:59:59') < today) r.remove();
-    });
-    var hobby = document.getElementById('hobby');
-    if (hobby && !hobby.querySelector('[data-date]')) hobby.remove();
-
     document.getElementById('yr').textContent = new Date().getFullYear();
 
     // Pause/play control for the looping table video; stay still if the visitor prefers reduced motion.
